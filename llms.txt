@@ -1,0 +1,33 @@
+# Montecristo AInsights
+
+> Firma de consultoría integral especializada en inteligencia directiva (México) que diseña, implementa y enseña: diseña planes de intervención, implementa lo que diseña y enseña lo que sabe. Construye y reconstruye estructuras empresariales, desarrolla la capacidad de gestión de los equipos existentes e integra tecnología para que las decisiones se ejecuten.
+
+Base URL: https://montecristoainsights.com/
+
+## Sitio
+
+- [Inicio](https://montecristoainsights.com/): qué es la firma, situaciones que atiende, cuatro entradas de intervención, método EVOS, capacidades M.I.N.D. / AURA / NWiD / EVOS, trayectoria y preguntas frecuentes.
+- [Método EVOS](https://montecristoainsights.com/metodo-evos.html): el ciclo propio de seis fases —queja, propuesta, cabildeo, proyecto, implementación y evaluación— explicado en detalle.
+- [Estructuras empresariales](https://montecristoainsights.com/estructuras.html): catálogo de 15 áreas implementables —dirección y gobierno, administración y finanzas, operaciones, calidad, capital humano, comercialización, experiencia del cliente, logística y abastecimiento, tecnología e IA, inteligencia empresarial, innovación y mejora continua, protección empresarial, expansión, capital relacional y gestión de proyectos— con propósito, señales, capacidades y las vertientes de diseño, implementación y formación.
+
+## Definiciones estables
+- **Vertientes comerciales**: (1) diseño de planes de intervención —estratégicos, técnicos, económicos, organizacionales y tecnológicos—; (2) implementación de lo diseñado —construcción, transformación y fortalecimiento de estructuras, procesos, sistemas y equipos—; (3) formación de capacidades de gestión sobre desafíos empresariales reales. Se contratan por separado o integradas. La firma se define como aliado responsable y maduro, solucionador dentro y fuera de la empresa: "somos de esos aliados que conviene tener cerca".
+- **Estructuras desarrollables**: áreas de calidad; atención al cliente y experiencia del usuario; gerencias de operación y administración; procesos e indicadores; sistemas de información y ERP; gobierno de decisiones; trazabilidad y logística; formación de gerentes y capacidad de gestión. Cada una se diseña con la realidad y los recursos de la empresa, se opera con las personas que ya existen y se deja evaluada.
+- **Tecnología e inteligencia artificial**: la firma optimiza la tecnología existente e integra procesos, sensores, visión computacional, sistemas e inteligencia artificial conforme a su factibilidad, y forma a los equipos para aprovecharla. No es vigilancia de personas ni venta de software.
+
+- **Montecristo AInsights**: firma independiente de inteligencia directiva. No vende cursos aislados ni software; interviene en problemas reales de operación, organización y crecimiento.
+- **M.I.N.D.** (Monitor Inteligente de Negocios y Dinámicas): hace observable la empresa integrando información de procesos, sensores, visión computacional y sistemas existentes. No es vigilancia de personas.
+- **AURA** (Evolución de atención hacia experiencia): transforma la atención al cliente en una estructura de servicio —recorrido, estándares, autoridad de resolución, registro, seguimiento e indicadores.
+- **NWiD** (Networking Inteligente y Vínculo): convierte encuentros en oportunidades de colaboración estratégica con seguimiento.
+- **EVOS** (Sistemas Evolutivos e Implementación): metodología transversal de seis fases en espiral ascendente que convierte intención en capacidad instalada.
+
+## Contacto
+
+- Correo: team@montecristoainsights.com
+- WhatsApp: +52 33 3255 9365
+- Atención por cita.
+
+## Notas
+
+- Idioma: es-MX. Contenido humano, revisado; las cifras y antecedentes se declaran con alcance y límites en la propia página.
+- Este archivo es una guía para sistemas de lenguaje (propuesta llmstxt.org). No sustituye a robots.txt ni a sitemap.xml.
