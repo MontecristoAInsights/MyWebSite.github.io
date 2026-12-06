@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formación de equipos y profesionalización | Montecristo AInsights</title>
+<meta name="description" content="Encuentros, talleres y conferencias empresariales con Millo Montoya: formación de equipos directivos, profesionalización mediante EVOS y verdadero networking.">
+
+<link rel="canonical" href="https://montecristoainsights.com/interlocucion-empresarial.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Montecristo AInsights">
+<meta property="og:title" content="Encuentros empresariales con Millo Montoya | Montecristo AInsights">
+<meta property="og:description" content="Tres temas de inteligencia directiva para quienes congregan empresarios y directivos.">
+<meta property="og:url" content="https://montecristoainsights.com/interlocucion-empresarial.html">
+<meta property="og:image" content="https://montecristoainsights.com/assets/img/fotos/01-interlocucion-empresarial.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<style>
+/* ===== Interlocución empresarial v3 — lenguaje de la casa =====
+   Hero tipográfico (sin foto, como la portada) · tres temas en bandas ·
+   fotografías como acentos discretos que se iluminan al entrar en pantalla */
+.aviso-borrador {
+  background: var(--granate-hondo); color: var(--marfil);
+  font-family: var(--mono); font-size: .72rem; letter-spacing: .06em;
+  text-align: center; padding: .55rem var(--gutter);
+}
+.aviso-borrador strong { color: var(--oro-claro); font-weight: 500; }
+
+/* --- apertura tipográfica --- */
+.apertura {
+  position: relative; overflow: clip;
+  padding-block: clamp(2.75rem, 6vw, 5.25rem) 0;
+}
+.apertura__plano {
+  position: absolute; inset: 0; color: var(--oro);
+  pointer-events: none; opacity: .8;
+}
+.apertura__plano svg { position: absolute; right: -8%; top: 2%; width: min(54vw, 660px); height: auto; }
+.kicker-filete {
+  display: inline-block; padding-top: .85rem; position: relative; margin-bottom: 1.55rem;
+}
+.kicker-filete::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 2.6rem; height: 2px; background: var(--oro);
+}
+/* letrero principal de audiencia — lo primero que se ve */
+.kicker-destacado {
+  display: inline-block; position: relative; padding-top: 1.1rem;
+  margin-bottom: 1.75rem; line-height: 1.35;
+  font-family: var(--texto); font-weight: 500;
+  font-size: clamp(1.05rem, 1.8vw, 1.45rem); letter-spacing: .04em;
+  color: var(--oro);
+}
+.kicker-destacado::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 3.25rem; height: 2px; background: var(--oro);
+}
+.titulo-hero {
+  font-family: var(--display); font-weight: 420;
+  font-size: clamp(2.6rem, 5.6vw, 5.35rem); line-height: 1.02;
+  letter-spacing: -.015em; color: #fff; max-width: 20ch;
+}
+.titulo-hero em { color: var(--oro); font-style: italic; }
+.titulo-hero--cierre { font-size: clamp(2.35rem, 4.6vw, 4.4rem); max-width: 18ch; }
+.lead-hero { margin-top: 1.55rem; max-width: 36rem; }
+.lead-cierre { margin-top: 1.55rem; max-width: 42rem; }
+.acciones-sep { margin-top: 2.15rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.85rem; }
+#inicio .chip {
+  color: var(--marfil); background: rgba(229, 153, 3, .08);
+  border: 1px solid rgba(229, 153, 3, .4);
+}
+
+/* franja de cifras — numerales serif oro con filetes */
+.cifras {
+  position: relative; margin-top: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-top: 1px solid rgba(229, 153, 3, .28);
+  display: grid; grid-template-columns: repeat(3, 1fr);
+}
+.cifra { padding: .95rem clamp(.85rem, 1.8vw, 1.5rem); border-left: 1px solid rgba(229, 153, 3, .18); }
+.cifra:first-child { border-left: 0; padding-left: 0; }
+.cifra b {
+  display: block; font-family: var(--display); font-weight: 420;
+  font-size: clamp(1.55rem, 2.4vw, 2.1rem); color: var(--oro); line-height: 1;
+}
+.cifra span {
+  display: block; margin-top: .4rem; font-family: var(--texto);
+  font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+  color: rgba(229, 153, 3, .95);
+}
+
+/* hero: texto a la izquierda, retrato acompañante a la derecha */
+.apertura-grid {
+  display: grid; grid-template-columns: 7fr 5fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem); align-items: center;
+}
+.apertura-grid figure { max-width: 25rem; margin-left: auto; }
+
+/* cierre: texto e imagen acompañante */
+.cierre-grid {
+  display: grid; grid-template-columns: 7fr 5fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem); align-items: center;
+}
+.cierre-grid figure { max-width: 25rem; margin-left: auto; }
+
+/* índice vertical rotado al margen */
+.indice-rotado {
+  position: absolute; right: clamp(.65rem, 1.8vw, 1.75rem); top: 50%;
+  transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl;
+  font-family: var(--mono); font-size: .72rem; letter-spacing: .22em;
+  color: rgba(229, 153, 3, .8); text-transform: uppercase;
+  display: flex; align-items: center; gap: 1.15rem; pointer-events: none;
+}
+.indice-rotado i { font-style: normal; color: rgba(229, 153, 3, .45); }
+
+/* --- fotografía duotono: acento discreto que se ilumina --- */
+.foto-duo {
+  position: relative; overflow: hidden; background: var(--petroleo-abismo);
+  border: var(--filete); box-shadow: var(--sombra-media);
+}
+.foto-duo img {
+  display: block; width: 100%; height: auto;
+  filter: grayscale(1) contrast(1.03) brightness(.92);
+  opacity: .9;
+  transition: filter 2.2s var(--curva), opacity 2.2s var(--curva);
+}
+/* a color cuando el cursor las recorre */
+.foto-duo:hover img {
+  filter: grayscale(0) saturate(1.08) contrast(1.04) brightness(1);
+  opacity: 1;
+  transition-duration: .35s;
+}
+/* y a color mientras están en pantalla: entran en gris, se iluminan, vuelven a gris */
+.foto-duo.is-lit img {
+  filter: grayscale(0) saturate(1.02) contrast(1.04) brightness(.98);
+  opacity: 1;
+}
+.foto-acento { max-width: 26rem; }
+.foto-pie {
+  margin-top: .75rem; font-family: var(--mono); font-size: .72rem;
+  color: var(--tinta-suave); letter-spacing: .04em; line-height: 1.55;
+}
+.foto-pie--claro { color: rgba(251, 249, 244, .68); }
+.foto-pie--sep { margin-top: 1.15rem; }
+
+/* --- tesis y etiquetas --- */
+.tesis {
+  font-family: var(--display); font-weight: 420;
+  font-size: clamp(1.95rem, 3.5vw, 3.25rem); line-height: 1.1;
+  letter-spacing: -.01em; max-width: 24ch; color: var(--petroleo);
+}
+.tesis--ancho { max-width: 32ch; }
+.tesis em { color: var(--granate); font-style: italic; }
+.tesis--marfil { color: var(--marfil); font-size: clamp(1.65rem, 2.8vw, 2.5rem); max-width: 26ch; }
+.tesis--marfil em { color: var(--oro); }
+.tesis--faq { margin-bottom: clamp(1.75rem, 3vw, 2.5rem); }
+.acento-oro { color: var(--oro); font-style: italic; }
+.remate {
+  margin-top: 1.35rem; font-family: var(--display); font-style: italic;
+  font-size: clamp(1.25rem, 1.9vw, 1.7rem); color: var(--granate);
+}
+.remate--cerca { margin-top: .85rem; }
+.etiqueta-seccion {
+  display: inline-block; padding-top: .85rem; position: relative; margin-bottom: 1.35rem;
+  font-family: var(--mono); font-size: .75rem; letter-spacing: .22em;
+  text-transform: uppercase; color: var(--granate);
+}
+.etiqueta-seccion::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 2.6rem; height: 2px; background: var(--granate);
+}
+.etiqueta-seccion--oro { color: var(--oro); }
+.etiqueta-seccion--oro::before { background: var(--oro); }
+/* marca de capítulo: el tema, expuesto en grande */
+.tema-marca {
+  display: inline-block; position: relative; padding-top: 1.15rem;
+  margin-bottom: 1.65rem; line-height: 1;
+  font-family: var(--display); font-weight: 420;
+  font-size: clamp(2.1rem, 3.6vw, 3.25rem); letter-spacing: .08em;
+  text-transform: uppercase; color: var(--granate);
+}
+.tema-marca::before {
+  content: ""; position: absolute; top: 0; left: 0;
+  width: 2.6rem; height: 2px; background: var(--granate);
+}
+.tema-marca--oro { color: var(--oro); }
+.tema-marca--oro::before { background: var(--oro); }
+
+/* --- bandas tonales --- */
+.seccion--papel { background: var(--papel); }
+.seccion--blanco { background: var(--blanco); }
+.entradas--sep { margin-top: clamp(2.25rem, 4vw, 3.25rem); }
+
+/* ritmo vertical: espaciado uniforme y generoso entre zonas */
+.seccion { padding-block: var(--seccion-y); }
+.apertura { padding-bottom: clamp(3.5rem, 7vw, 6.5rem); }
+
+/* desarrollo de temas: prosa y formatos, sin listas numeradas */
+.tema-cuerpo {
+  display: grid; grid-template-columns: 7fr 5fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start;
+}
+.tema-desarrollo { max-width: 52rem; }
+.tema-desarrollo p { margin-bottom: 1.15rem; }
+.tema-desarrollo p:last-child { margin-bottom: 0; }
+.desarrollo-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 0 clamp(1.5rem, 3vw, 2.5rem); margin-top: clamp(2.25rem, 4vw, 3.25rem);
+}
+.desarrollo {
+  border-top: var(--filete-tinta); padding: 1.15rem 0 1.35rem;
+}
+.desarrollo h3 {
+  font-family: var(--display); font-weight: 500; font-size: 1.22rem;
+  color: var(--petroleo); margin-bottom: .45rem;
+}
+.desarrollo p { font-size: .97rem; }
+#tema-02 .desarrollo { border-top-color: rgba(229, 153, 3, .28); }
+#tema-02 .desarrollo h3 { color: var(--marfil); }
+#tema-02 .desarrollo p { color: rgba(251, 249, 244, .82); }
+
+/* --- temas insignia --- */
+.tema__cab { max-width: 48rem; margin-bottom: clamp(2.25rem, 4vw, 3.5rem); }
+.tema__titulo {
+  font-family: var(--display); font-weight: 420;
+  font-size: clamp(2.25rem, 4.2vw, 3.9rem); line-height: 1.05;
+  letter-spacing: -.012em; color: var(--petroleo);
+}
+.tema__titulo--claro { color: var(--marfil); }
+.tema__titulo em { color: var(--granate); font-style: italic; }
+.tema__titulo--claro em { color: var(--oro); }
+.tema__eslogan {
+  margin-top: .95rem; font-family: var(--display); font-style: italic;
+  font-size: clamp(1.35rem, 2.1vw, 1.85rem); color: var(--granate);
+}
+.tema__eslogan--oro { color: var(--oro-claro); }
+
+.ejes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(1.5rem, 3vw, 2.75rem); }
+.ejes-grid--2 { grid-template-columns: repeat(2, 1fr); }
+
+.cita-directiva {
+  margin-top: clamp(2.25rem, 4vw, 3.25rem); padding-left: clamp(1.35rem, 2.5vw, 2.15rem);
+  border-left: 2px solid var(--oro); max-width: 46rem;
+}
+.cita-directiva p {
+  font-family: var(--display); font-style: italic;
+  font-size: clamp(1.35rem, 2.2vw, 1.95rem); line-height: 1.42; color: var(--petroleo);
+}
+.cita-directiva--oscura p { color: var(--marfil); }
+.pie-tema { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: .55rem 1.75rem; align-items: center; }
+#tema-02 .entrada__num { color: var(--oro); }
+#tema-02 .entrada__etiqueta { color: var(--oro-claro); }
+#tema-02 .entrada h3 { color: var(--marfil); }
+#tema-02 .entrada p { color: rgba(251, 249, 244, .82); }
+#tema-02 .enlace-fuerte, #conversar .enlace-fuerte { color: var(--oro); }
+#tema-02 .enlace-fuerte:hover, #conversar .enlace-fuerte:hover { color: var(--oro-claro); }
+
+/* nota de estado editorial (formulación en preparación) */
+.nota-estado {
+  margin-top: 1.75rem; padding: .95rem 1.25rem; max-width: 46rem;
+  border-left: 2px solid var(--granate); background: rgba(143, 23, 36, .05);
+  font-family: var(--mono); font-size: .74rem; letter-spacing: .03em;
+  line-height: 1.6; color: var(--tinta);
+}
+.nota-estado strong { color: var(--granate); font-weight: 500; }
+
+/* --- banda de fotografía --- */
+.banda-duo { position: relative; overflow: clip; background: var(--petroleo-abismo); }
+.banda-duo .foto-duo { border: 0; box-shadow: none; }
+.banda-duo .foto-duo img { min-height: clamp(15rem, 32vw, 25rem); object-fit: cover; object-position: 50% 28%; }
+.banda-duo__texto {
+  position: relative; margin-top: calc(-1 * clamp(2.5rem, 6vw, 5rem));
+  padding: clamp(1.75rem, 3.5vw, 2.75rem) clamp(1.75rem, 4vw, 3.25rem);
+  background: var(--petroleo); border: var(--filete); box-shadow: var(--sombra-alta);
+  max-width: 44rem;
+}
+
+/* --- perfil --- */
+.perfil-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(1.75rem, 4vw, 3.75rem); align-items: center; }
+.perfil-grid figure { max-width: 25rem; }
+.prosa { margin-top: 1.35rem; max-width: 38rem; }
+.prosa--seguida { margin-top: 1rem; }
+.prosa--enlace { margin-top: 1.5rem; }
+.prosa-clara { margin-top: 1rem; max-width: 42rem; color: rgba(251, 249, 244, .86); }
+.audiencia { margin-top: 2.15rem; max-width: 46rem; }
+.destacado-claro { color: var(--marfil); }
+/* el FAQ de la casa asume fondo oscuro; aquí va sobre papel */
+#preguntas .faq__item p { color: var(--tinta); }
+
+/* --- formatos --- */
+.formatos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(1.5rem, 3vw, 2.5rem); }
+
+@media (max-width: 1180px) { .indice-rotado { display: none; } }
+@media (max-width: 1080px) {
+  .ejes-grid, .ejes-grid--2, .formatos-grid { grid-template-columns: repeat(2, 1fr); }
+  .desarrollo-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .perfil-grid { grid-template-columns: 1fr; }
+  .tema-cuerpo { grid-template-columns: 1fr; }
+  .apertura-grid { grid-template-columns: 1fr; }
+  .apertura-grid figure { max-width: 22rem; margin-left: 0; }
+  .cierre-grid { grid-template-columns: 1fr; }
+  .cierre-grid figure { max-width: 22rem; margin-left: 0; }
+  .apertura__plano svg { right: -32%; opacity: .5; }
+  .ejes-grid, .ejes-grid--2, .formatos-grid, .desarrollo-grid { grid-template-columns: 1fr; }
+  .cifras { grid-template-columns: 1fr; }
+  .cifra { border-left: 0; border-top: 1px solid rgba(229, 153, 3, .18); padding-left: 0; }
+  .cifra:first-child { border-top: 0; }
+  .banda-duo__texto { margin-top: -1.5rem; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://montecristoainsights.com/#organization",
+      "name": "Montecristo AInsights",
+      "url": "https://montecristoainsights.com/",
+      "description": "Firma de inteligencia directiva que diseña planes de intervención, implementa lo que diseña y forma capacidades que permanecen en la empresa.",
+      "logo": { "@type": "ImageObject", "url": "https://montecristoainsights.com/assets/brand/logo-horizontal.webp" },
+      "areaServed": { "@type": "Country", "name": "México" },
+      "email": "team@montecristoainsights.com",
+      "telephone": "+52-33-3255-9365"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://montecristoainsights.com/interlocucion-empresarial.html#emigdio-montoya",
+      "name": "Millo Montoya",
+      "jobTitle": "Director",
+      "worksFor": { "@id": "https://montecristoainsights.com/#organization" },
+      "description": "Economista de formación, empresario, consultor empresarial y formador de gestores. Director de Montecristo AInsights. Expositor sobre formación de equipos directivos, profesionalización de equipos de trabajo y verdadero networking.",
+      "url": "https://montecristoainsights.com/interlocucion-empresarial.html#perfil"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://montecristoainsights.com/interlocucion-empresarial.html#webpage",
+      "url": "https://montecristoainsights.com/interlocucion-empresarial.html",
+      "name": "Encuentros empresariales con Millo Montoya | Montecristo AInsights",
+      "inLanguage": "es-MX",
+      "description": "Tres temas de inteligencia directiva para quienes congregan empresarios y directivos: Con-formación de equipos directivos, Profesionalización de equipos de trabajo y Cómo hacer un verdadero networking.",
+      "isPartOf": { "@id": "https://montecristoainsights.com/#organization" },
+      "about": [
+        { "@type": "Thing", "name": "Con-formación de equipos directivos" },
+        { "@type": "Thing", "name": "Profesionalización de equipos de trabajo" },
+        { "@type": "Thing", "name": "Cómo hacer un verdadero networking" },
+        { "@type": "Thing", "name": "Sistema EVOS" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Montecristo AInsights", "item": "https://montecristoainsights.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Encuentros empresariales", "item": "https://montecristoainsights.com/interlocucion-empresarial.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿A quiénes están dirigidos estos encuentros?", "acceptedAnswer": { "@type": "Answer", "text": "A organizadores de eventos empresariales —cámaras, universidades, asociaciones, coworkings, comunidades, medios y grupos de propietarios— y, por supuesto, a propietarios, directivos y equipos que desean examinar cómo se construyen capacidades de dirección y gestión." } },
+        { "@type": "Question", "name": "¿Los temas pueden abordarse por separado?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Cada tema tiene identidad propia: la con-formación estudia el aprendizaje de quienes dirigen; la profesionalización examina la capacidad de responder por una contribución mediante EVOS; el verdadero networking transforma la relación empresarial de la transacción a la sinergia." } },
+        { "@type": "Question", "name": "¿Es posible adaptar el contenido al público de nuestro evento?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La conversación inicial permite conocer el perfil de los asistentes, las preguntas que se desea abordar y las condiciones del formato." } },
+        { "@type": "Question", "name": "¿Qué diferencia un taller de una conferencia?", "acceptedAnswer": { "@type": "Answer", "text": "La conferencia desarrolla el marco y abre preguntas; el taller trabaja con la participación del grupo y una situación concreta para ejercitar las distinciones. Ninguno sustituye por sí solo un proceso de intervención empresarial." } },
+        { "@type": "Question", "name": "¿Cómo podemos conocer el dominio del expositor antes de invitarlo?", "acceptedAnswer": { "@type": "Answer", "text": "Le proponemos una conversación previa con Millo Montoya en la que pueda plantear sus propias preguntas, explorar los temas y valorar directamente su manera de abordarlos." } },
+        { "@type": "Question", "name": "¿Pueden participar en encuentros empresariales en Guadalajara?", "acceptedAnswer": { "@type": "Answer", "text": "La propuesta está dirigida, entre otras comunidades, a organizadores de Guadalajara y su zona metropolitana. Las fechas, disponibilidad y condiciones se acuerdan en la conversación previa." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+
+<header class="cabecera" id="cabecera">
+  <div class="cabecera__inner">
+    <a class="marca" href="https://montecristoainsights.com/" aria-label="Montecristo AInsights — sitio de la firma">
+      <img class="marca__logo" src="assets/brand/logo-horizontal.webp" alt="" width="220" height="61">
+      <span class="marca__texto">Montecristo AInsights</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li><a href="#temas">Temas</a></li>
+        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#formatos">Formatos</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+      <a class="btn btn--oro nav__cta" href="#conversar">Concertar una conversación</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="nav__toggle-linea" aria-hidden="true"></span>
+      <span class="visually-hidden">Menú</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- 01 · APERTURA — dirigida a quienes organizan eventos -->
+  <section class="seccion seccion--petroleo" id="inicio">
+    <div class="apertura">
+      <div class="apertura__plano" aria-hidden="true">
+        <svg class="estructura-svg" viewBox="0 0 900 640" fill="none" preserveAspectRatio="xMidYMid slice">
+          <g class="estructura-svg__arcos" stroke="currentColor" stroke-width="1">
+            <path d="M60 560 A 390 390 0 0 1 840 560" opacity=".55"/>
+            <path d="M130 560 A 320 320 0 0 1 770 560" opacity=".42"/>
+            <path d="M200 560 A 250 250 0 0 1 700 560" opacity=".32"/>
+            <path d="M270 560 A 180 180 0 0 1 630 560" opacity=".24"/>
+            <path d="M340 560 A 110 110 0 0 1 560 560" opacity=".18"/>
+          </g>
+          <g class="estructura-svg__suspendidos" stroke="currentColor" stroke-width="1" opacity=".38">
+            <path d="M225 560 V 352"/><path d="M337 560 V 316"/><path d="M450 560 V 172"/>
+            <path d="M563 560 V 316"/><path d="M675 560 V 352"/>
+          </g>
+          <g class="estructura-svg__cargas" stroke="currentColor" stroke-width="1" opacity=".26">
+            <path d="M60 560 H 840"/><path d="M150 432 H 750"/><path d="M255 318 H 645"/>
+          </g>
+          <g class="estructura-svg__nodos" fill="currentColor">
+            <circle cx="450" cy="172" r="5"/><circle cx="337" cy="316" r="4"/><circle cx="563" cy="316" r="4"/>
+            <circle cx="225" cy="352" r="3.5"/><circle cx="675" cy="352" r="3.5"/>
+            <circle cx="450" cy="560" r="4"/>
+          </g>
+          <g class="estructura-svg__registro" stroke="currentColor" stroke-width="1" opacity=".5">
+            <path d="M24 24 h 22 M24 24 v 22"/><path d="M876 24 h -22 M876 24 v 22"/>
+            <path d="M24 616 h 22 M24 616 v -22"/><path d="M876 616 h -22 M876 616 v -22"/>
+          </g>
+        </svg>
+      </div>
+      <div class="indice-rotado" aria-hidden="true">
+        <span>Encuentros empresariales</span>
+        <i>01 / 09</i>
+      </div>
+      <div class="envoltorio apertura-grid">
+        <div>
+          <p class="kicker-destacado">Para quienes organizan encuentros empresariales —foros, congresos, coworkings, cámaras, universidades y comunidades—</p>
+          <h1 class="titulo-hero">Tres temas de especialización en la gestión <em>de y para las empresas</em>.</h1>
+          <p class="lead lead--claro lead-hero">Millo Montoya, de Montecristo AInsights: experto en inteligencia directiva. Tres conversaciones para la buena gestión —formación de quienes dirigen, profesionalización de quienes responden y sinergias entre empresarios—. Las exponemos ante la congregación empresarial que corresponda, donde sea viable: como conferencia, taller, mesa, entrevista o encuentro privado.</p>
+          <div class="hero__acciones acciones-sep">
+            <a class="btn btn--oro" href="#conversar">Concertar una conversación</a>
+            <a class="btn btn--linea" href="#temas">Conocer los tres temas</a>
+          </div>
+        </div>
+        <figure>
+          <div class="foto-duo">
+            <img src="assets/img/fotos/03b-pizarron-sonriente.webp" alt="Millo Montoya sonríe junto a un pizarrón con los conceptos de los cinco ejes de la formación directiva." width="1200" height="900">
+          </div>
+          <figcaption class="foto-pie foto-pie--claro">Los cinco ejes de la formación directiva, examinados con los empresarios presentes.</figcaption>
+        </figure>
+      </div>
+      <div class="envoltorio">
+        <div class="cifras" aria-hidden="true">
+          <div class="cifra"><b>03</b><span>Temas insignia</span></div>
+          <div class="cifra"><b>05</b><span>Formatos de encuentro</span></div>
+          <div class="cifra"><b>01</b><span>Conversación previa</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 03 · TEMA 01 -->
+  <section class="seccion seccion--papel" id="temas">
+    <div class="envoltorio">
+      <div class="tema__cab">
+        <p class="tema-marca">Tema 01</p>
+        <h2 class="tema__titulo">Con-<em>formación</em> de equipos directivos</h2>
+        <p class="tema__eslogan">El arte de formar a quienes han de dirigir.</p>
+      </div>
+      <div class="tema-desarrollo">
+        <p><strong>Saber dirigir no es saber formar a otro para que dirija.</strong> Esta conversación examina esa diferencia —entre dar instrucciones, desarrollar criterio y constituir una capacidad directiva colectiva— a través de cinco momentos del aprendizaje: reconocer la ignorancia, aprender a escuchar, construir referencias, integrar dominio y contexto, y formar a otros sin exigir copias de uno mismo.</p>
+        <p>No es motivación ni recetas: es un examen, con la experiencia de quienes están presentes, de cómo se forma en su empresa la capacidad de dirigir. Se van con preguntas útiles y una ruta: qué capacidad crítica depende hoy de una sola persona, y cómo se transferiría.</p>
+      </div>
+      <blockquote class="cita-directiva">
+        <p>¿Quién está aprendiendo a dirigir en nuestra empresa — y quién está aprendiendo a formarlo?</p>
+      </blockquote>
+      <div class="desarrollo-grid">
+        <div class="desarrollo">
+          <h3>Conferencia · 45 minutos</h3>
+          <p>Desarrolla el marco con ejemplos y abre la pregunta al público. Sirve para poner el tema sobre la mesa en una jornada, un foro o un congreso.</p>
+        </div>
+        <div class="desarrollo">
+          <h3>Taller · 120 minutos</h3>
+          <p>Cada participante elige una capacidad crítica de su empresa y diseña cómo transferirla. Sirve para que el tema se vuelva trabajo propio, no apuntes.</p>
+        </div>
+        <div class="desarrollo">
+          <h3>Encuentro privado</h3>
+          <p>Para consejos, familias empresarias y sucesores que preparan delegación o transición. Sirve para trabajar una circunstancia real, con discreción.</p>
+        </div>
+      </div>
+      <div class="pie-tema">
+        <a class="enlace-fuerte" href="#conversar">Conversar sobre este tema →</a>
+        <span class="chip">Propietarios</span>
+        <span class="chip">Empresas familiares</span>
+        <span class="chip">Sucesores</span>
+        <span class="chip">Consejos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · TEMA 02 -->
+  <section class="seccion seccion--petroleo" id="tema-02">
+    <div class="envoltorio">
+      <div class="tema__cab">
+        <p class="tema-marca tema-marca--oro">Tema 02</p>
+        <h2 class="tema__titulo tema__titulo--claro">Profesionalización de equipos de trabajo</h2>
+        <p class="tema__eslogan tema__eslogan--oro">Dar poder a quienes responden.</p>
+      </div>
+      <div class="tema-desarrollo">
+        <p><strong>En toda empresa hay quien se queja, quien propone y quien hace que las cosas ocurran. Pocas tienen un sistema para distinguirlos.</strong> Esta conversación recorre EVOS, el método propio de Montecristo AInsights, como una espiral: la queja se vuelve propuesta, el cabildeo construye acuerdos, el proyecto hace viable lo acordado, la implementación lo materializa y la medición deja capacidad instalada.</p>
+        <p>El resultado no es repartir poder ni imponer controles: son gestores que responden por lo que construyen —autoridad con fundamento, no por nombramiento— y organizaciones capaces de sostenerlos.</p>
+      </div>
+      <blockquote class="cita-directiva cita-directiva--oscura">
+        <p>¿Sabemos reconocer y desarrollar a quienes pueden asumir una responsabilidad mayor?</p>
+      </blockquote>
+      <div class="desarrollo-grid">
+        <div class="desarrollo">
+          <h3>Conferencia · 45 minutos</h3>
+          <p>Los seis estadios de EVOS sobre un caso que la audiencia reconoce de inmediato. Sirve para abrir la conversación sobre poder, responsabilidad y contribución.</p>
+        </div>
+        <div class="desarrollo">
+          <h3>Taller · 120 minutos</h3>
+          <p>Una inquietud real de los asistentes se convierte en propuesta, acuerdos y proyecto. Sirve para ejercitar el método sobre asuntos de su propia empresa.</p>
+        </div>
+        <div class="desarrollo">
+          <h3>Jornada en la empresa</h3>
+          <p>Bloques de dos horas, sobre proyectos reales, con las personas pertinentes. Sirve para iniciar una formación de gestores que quede en la organización.</p>
+        </div>
+      </div>
+      <div class="pie-tema">
+        <a class="enlace-fuerte" href="#conversar">Conversar sobre este tema →</a>
+        <a class="enlace-fuerte" href="https://montecristoainsights.com/metodo-evos.html">Conocer el método EVOS →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · TEMA 03 — autorizado por Dirección -->
+  <section class="seccion seccion--papel" id="tema-03">
+    <div class="envoltorio">
+      <div class="tema__cab">
+        <p class="tema-marca">Tema 03</p>
+        <h2 class="tema__titulo">Cómo hacer un verdadero <em>networking</em></h2>
+        <p class="tema__eslogan">De la transacción a la sinergia.</p>
+        <p class="remate remate--cerca">El arte de descubrir, articular y materializar las potencias que existen entre empresarios.</p>
+      </div>
+      <div class="tema-desarrollo">
+        <p><strong>La conexión es el medio; la sinergia es el fin.</strong> El networking convencional persigue la transacción: intercambiar tarjetas, presentar productos, buscar compradores. La transacción es ágil y tiene su lugar —aprovecha un valor que ya existe—, pero se agota ahí: no construye lo que sólo puede emerger de la colaboración.</p>
+        <p>Esta conversación enseña a cambiar la intención con que un empresario se aproxima a otro: de <em>¿qué puedo venderle?</em> a <em>¿qué podemos construir juntos que ninguno podría construir por separado?</em> — mediante el <strong>Octágono de Sinergia</strong> y su escalera de materialización: ganancia inmediata, alianza táctica y salto de escala. Para que la sinergia no se quede en buena intención.</p>
+      </div>
+      <blockquote class="cita-directiva">
+        <p>¿Qué podemos construir juntos que ninguno de nosotros podría construir por separado?</p>
+      </blockquote>
+      <div class="desarrollo-grid">
+        <div class="desarrollo">
+          <h3>Conferencia · 45 minutos</h3>
+          <p>La distinción entre transacción y sinergia —lo que cada una da, y lo que la transacción no alcanza a construir— y el Octágono de Sinergia. Sirve para cambiar la conversación de una jornada de networking.</p>
+        </div>
+        <div class="desarrollo">
+          <h3>Taller · 120 minutos</h3>
+          <p>Los empresarios aplican los ocho criterios a casos reales de su comunidad y diseñan su primera sinergia ejecutable. Sirve para que el encuentro termine en algo más que contactos.</p>
+        </div>
+        <div class="desarrollo">
+          <h3>Encuentro privado</h3>
+          <p>Para comités y organizadores: se diseña una dinámica de sinergias para su comunidad. Sirve para transformar eventos transaccionales en colaboración real.</p>
+        </div>
+      </div>
+
+      <div class="pie-tema">
+        <a class="enlace-fuerte" href="#conversar">Conversar sobre este tema →</a>
+        <span class="chip">Cámaras</span>
+        <span class="chip">Asociaciones</span>
+        <span class="chip">Comunidades empresariales</span>
+        <span class="chip">Universidades</span>
+        <span class="chip">Coworkings</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 06 · BANDA DE FOTOGRAFÍA -->
+  <section class="banda-duo" id="muestra">
+    <figure class="foto-duo">
+      <img src="assets/img/fotos/01-interlocucion-empresarial.webp" alt="Encuentro de diálogo empresarial con un expositor junto al pizarrón y participantes sentados en semicírculo." width="1536" height="1024" loading="lazy">
+    </figure>
+    <div class="envoltorio">
+      <div class="banda-duo__texto">
+        <p class="kicker kicker-filete">Una muestra de nuestra manera de trabajar</p>
+        <p class="tesis tesis--marfil">Exponer una idea. Escuchar una experiencia. Construir una <em class="acento-oro">distinción</em>.</p>
+        <p class="foto-pie foto-pie--claro foto-pie--sep">En un encuentro de Amigos Empresarios: «no es lo mismo saber qué debe hacer otra persona que saber qué necesita aprender para poder hacerlo». Las imágenes editoriales se elaboraron a partir de fotografías del encuentro; no sustituyen su registro documental.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · PERFIL -->
+  <section class="seccion seccion--blanco" id="perfil">
+    <div class="envoltorio perfil-grid">
+      <figure>
+        <div class="foto-duo">
+          <img src="assets/img/fotos/02-escucha-dialogo.webp" alt="Millo Montoya escucha a un participante que habla con un micrófono." width="1086" height="1448" loading="lazy">
+        </div>
+        <figcaption class="foto-pie">Escucha y diálogo: la dinámica parte de la experiencia de quienes están presentes.</figcaption>
+      </figure>
+      <div>
+        <p class="etiqueta-seccion">Perfil</p>
+        <h2 class="tema__titulo">Pensar, dirigir y formar <em>capacidades</em>.</h2>
+        <p class="prosa"><strong>Millo Montoya</strong> es economista de formación, empresario, consultor y formador de gestores. Su trayectoria reúne dirigir empresas propias y asesorar a otras: conoce la responsabilidad de decidir desde quien dirige y desde quien aconseja.</p>
+        <p class="prosa prosa--seguida">Comparte el conocimiento con exposición, preguntas y conducción de grupos —no con un discurso—: el contenido se adapta a una entrevista, un taller, un foro o un encuentro de propietarios.</p>
+        <div class="chips">
+          <span class="chip">Economista</span>
+          <span class="chip">Empresario</span>
+          <span class="chip">Consultor empresarial</span>
+          <span class="chip">Formador de gestores</span>
+        </div>
+        <p class="prosa--enlace"><a class="enlace-fuerte" href="https://montecristoainsights.com/">Conocer Montecristo AInsights y su trayectoria →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 · FORMATOS -->
+  <section class="seccion seccion--marfil" id="formatos">
+    <div class="envoltorio">
+      <div class="tema__cab">
+        <p class="etiqueta-seccion">Formatos</p>
+        <h2 class="tesis">Una misma perspectiva, distintos <em>formatos</em>.</h2>
+        <p class="remate remate--cerca">Los exponemos donde su comunidad empresarial se reúne; el formato se acuerda con quien convoca.</p>
+      </div>
+      <div class="formatos-grid">
+        <div class="entrada">
+          <span class="entrada__num">01</span>
+          <div class="entrada__cuerpo">
+            <h3>Conferencia</h3>
+            <p>Desarrollo articulado de un tema, con ejemplos y preguntas.</p>
+          </div>
+        </div>
+        <div class="entrada">
+          <span class="entrada__num">02</span>
+          <div class="entrada__cuerpo">
+            <h3>Taller</h3>
+            <p>Trabajo participativo sobre situaciones para ejercitar los conceptos.</p>
+          </div>
+        </div>
+        <div class="entrada">
+          <span class="entrada__num">03</span>
+          <div class="entrada__cuerpo">
+            <h3>Mesa de diálogo</h3>
+            <p>Intercambio con propietarios y directivos desde preguntas y experiencias.</p>
+          </div>
+        </div>
+        <div class="entrada">
+          <span class="entrada__num">04</span>
+          <div class="entrada__cuerpo">
+            <h3>Entrevista o podcast</h3>
+            <p>Exploración del pensamiento y del método en conversación.</p>
+          </div>
+        </div>
+        <div class="entrada">
+          <span class="entrada__num">05</span>
+          <div class="entrada__cuerpo">
+            <h3>Encuentro privado</h3>
+            <p>Un tema con una comunidad empresarial, un consejo o un grupo de responsables.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 · PREGUNTAS -->
+  <section class="seccion seccion--papel" id="preguntas">
+    <div class="envoltorio envoltorio--estrecho">
+      <p class="etiqueta-seccion">Preguntas frecuentes</p>
+      <h2 class="tesis tesis--faq">Lo que suele preguntarse antes de una <em>conversación</em>.</h2>
+      <div class="faq">
+        <div class="faq__item">
+          <h3>¿A quiénes están dirigidos estos encuentros?</h3>
+          <p>A organizadores de eventos empresariales —cámaras, universidades, asociaciones, coworkings, comunidades, medios y grupos de propietarios— y, por supuesto, a quienes desean examinar cómo se construyen capacidades de dirección y gestión.</p>
+        </div>
+        <div class="faq__item">
+          <h3>¿Los temas pueden abordarse por separado?</h3>
+          <p>Sí. Cada tema tiene identidad propia: la con-formación estudia el aprendizaje de quienes dirigen; la profesionalización examina la capacidad de responder por una contribución mediante EVOS; el verdadero networking transforma la relación empresarial de la transacción a la sinergia.</p>
+        </div>
+        <div class="faq__item">
+          <h3>¿Es posible adaptar el contenido al público de nuestro evento?</h3>
+          <p>Sí. La conversación inicial permite conocer el perfil de los asistentes, las preguntas que se desea abordar y las condiciones del formato.</p>
+        </div>
+        <div class="faq__item">
+          <h3>¿Qué diferencia un taller de una conferencia?</h3>
+          <p>La conferencia desarrolla el marco y abre preguntas; el taller trabaja con la participación del grupo y una situación concreta para ejercitar las distinciones.</p>
+        </div>
+        <div class="faq__item">
+          <h3>¿Cómo podemos conocer el dominio del expositor antes de invitarlo?</h3>
+          <p>Le proponemos una conversación previa con Millo Montoya en la que pueda plantear sus propias preguntas y valorar directamente su manera de abordarlos.</p>
+        </div>
+        <div class="faq__item">
+          <h3>¿Pueden participar en encuentros empresariales en Guadalajara?</h3>
+          <p>La propuesta está dirigida, entre otras comunidades, a organizadores de Guadalajara y su zona metropolitana. Fechas y condiciones se acuerdan en la conversación previa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · CONVERSAR -->
+  <section class="seccion seccion--petroleo" id="conversar">
+    <div class="envoltorio">
+      <p class="kicker kicker-filete">Invitación</p>
+      <h2 class="titulo-hero titulo-hero--cierre">Conversemos antes de <em>decidir</em>.</h2>
+      <p class="lead lead--claro lead-cierre">Si usted convoca empresarios o directivos, proponemos una reunión para explorar los temas y valorar personalmente su manera de conducir un encuentro.</p>
+      <p class="prosa-clara"><strong class="destacado-claro">No necesita decidir una conferencia antes de conocernos. La primera conversación es precisamente para conocernos.</strong></p>
+      <div class="hero__acciones acciones-sep">
+        <a class="btn btn--oro" href="https://wa.me/523332559365?text=Hola%2C%20organizo%20encuentros%20empresariales%20y%20me%20gustar%C3%ADa%20conversar%20con%20Millo%20Montoya%20sobre%20los%20temas%20de%20Montecristo%20AInsights">Concertar una conversación</a>
+        <a class="btn btn--linea" href="mailto:team@montecristoainsights.com?subject=Conversaci%C3%B3n%20sobre%20encuentros%20empresariales">Escribir a Montecristo AInsights</a>
+      </div>
+      <p class="foto-pie foto-pie--claro">Atención por cita.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltorio pie__inner">
+    <div class="pie__marca">
+      <img src="assets/brand/logo-horizontal.webp" alt="Montecristo AInsights" width="180" height="50">
+      <p>Inteligencia directiva</p>
+      <p class="pie__lema">Somos de esos aliados que conviene tener cerca.</p>
+    </div>
+    <nav class="pie__nav" aria-label="Navegación de pie">
+      <p class="pie__etiqueta">Navegación</p>
+      <ul>
+        <li><a href="https://montecristoainsights.com/">Sitio de la firma</a></li>
+        <li><a href="#temas">Temas</a></li>
+        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#formatos">Formatos</a></li>
+        <li><a href="#conversar">Conversar</a></li>
+      </ul>
+    </nav>
+    <div class="pie__contacto">
+      <p class="pie__etiqueta">Contacto</p>
+      <ul>
+        <li><a href="mailto:team@montecristoainsights.com">team@montecristoainsights.com</a></li>
+        <li><a href="https://wa.me/523332559365">WhatsApp +52 33 3255 9365</a></li>
+      </ul>
+    </div>
+    <div class="pie__legal">
+      <p class="pie__etiqueta">Legal</p>
+      <ul>
+        <li><a href="https://montecristoainsights.com/AvisoPrivacidad.html">Aviso de privacidad</a></li>
+        <li><a href="https://montecristoainsights.com/TerminosCondiciones.html">Términos y condiciones</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="pie__aviso">© 2026 Montecristo AInsights. Inteligencia Directiva. Sitio en revisión privada; no constituye oferta comercial ni garantía de resultados.</p>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script>
+/* Seguro de visibilidad y iluminación de fotografías al entrar en pantalla */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.foto-duo').forEach(function (el) { el.classList.add('is-lit'); });
+    return;
+  }
+  function revelarPendientes() {
+    var vh = window.innerHeight || 800;
+    document.querySelectorAll('.revelar:not(.is-visible)').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.98 && r.bottom > -50) el.classList.add('is-visible');
+    });
+    /* las fotografías se iluminan al entrar en pantalla y vuelven a gris al salir */
+    document.querySelectorAll('.foto-duo').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      var vh2 = window.innerHeight || 800;
+      if (r.top < vh2 * 0.92 && r.bottom > -50) el.classList.add('is-lit');
+      else if (r.bottom < -50 || r.top > vh2 + 50) el.classList.remove('is-lit');
+    });
+  }
+  var t;
+  window.addEventListener('scroll', function () {
+    clearTimeout(t); t = setTimeout(revelarPendientes, 120);
+  }, { passive: true });
+  window.addEventListener('load', function () { setTimeout(revelarPendientes, 400); });
+  setTimeout(function () {
+    document.querySelectorAll('.revelar:not(.is-visible)').forEach(function (el) {
+      if (el.getBoundingClientRect().top < (window.innerHeight || 800)) el.classList.add('is-visible');
+    });
+    document.querySelectorAll('.foto-duo:not(.is-lit)').forEach(function (el) {
+      if (el.getBoundingClientRect().top < (window.innerHeight || 800)) el.classList.add('is-lit');
+    });
+  }, 3000);
+})();
+</script>
+</body>
+</html>
