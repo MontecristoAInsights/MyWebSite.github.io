@@ -549,7 +549,7 @@ em { font-style: italic; }
   white-space: nowrap;
 }
 .nav__lista a:hover, .nav__lista a[aria-current="true"] { color: var(--oro); border-color: var(--oro); }
-.nav__cta { padding: .75rem 1.35rem; font-size: .72rem; }
+.nav__cta { padding: .75rem 1.35rem; font-size: .72rem; white-space: nowrap; }
 .nav__toggle { display: none; }
 
 /* ---------- 7. Índice flotante (capa persistente) ---------- */
