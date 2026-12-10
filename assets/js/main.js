@@ -106,6 +106,22 @@
       obs.observe(el);
     });
 
+    /* red de seguridad: lo que ya está en pantalla se revela sin esperar al observador.
+       Evita texto invisible si el navegador difiere las notificaciones (pestaña en segundo
+       plano, captura automatizada, IO limitado) o si el observador no llega a disparar. */
+    function revelarEnPantalla() {
+      var vh = window.innerHeight || 800;
+      objetivos.forEach(function (el) {
+        if (el.classList.contains('is-visible')) return;
+        var r = el.getBoundingClientRect();
+        if (r.top < vh * 0.92 && r.bottom > 0) el.classList.add('is-visible');
+      });
+    }
+    if (document.readyState === 'complete') revelarEnPantalla();
+    else window.addEventListener('load', revelarEnPantalla);
+    requestAnimationFrame(revelarEnPantalla);
+    setTimeout(revelarEnPantalla, 700);
+
     var espiral = document.getElementById('espiral');
     if (espiral) {
       var obsEsp = new IntersectionObserver(function (es) {

@@ -1087,6 +1087,57 @@ em { font-style: italic; }
   }
 }
 
+/* ---------- 21b. Cabecera: la marca no se encima con la navegación ---------- */
+/* el lockup ya contiene el nombre: el texto duplicado se retira en todos los anchos */
+.marca__texto { display: none; }
+@media (max-width: 1366px) {
+  .cabecera__inner { gap: 1rem; }
+  .nav { gap: 1rem; }
+  .nav__lista { gap: .8rem; }
+  .nav__lista a { font-size: .68rem; letter-spacing: .08em; }
+  .nav__cta { padding: .6rem 1rem; font-size: .66rem; }
+}
+/* por debajo de 1024 la navegación se colapsa aunque la rejilla aguante más columnas */
+@media (max-width: 1024px) {
+  .nav {
+    position: fixed; inset: 4.25rem 0 auto 0;
+    background: var(--petroleo-hondo);
+    border-bottom: 1px solid rgba(229, 153, 3, .18);
+    flex-direction: column; align-items: stretch;
+    gap: 1.35rem;
+    padding: 1.75rem var(--gutter) 2.15rem;
+    transform: translateY(-130%);
+    transition: transform .45s var(--curva);
+  }
+  .nav.is-open { transform: none; }
+  .nav__lista { flex-direction: column; gap: 0; }
+  .nav__lista a {
+    display: block; padding: .95rem 0;
+    border-bottom: 1px solid rgba(229, 153, 3, .14);
+    font-size: .85rem;
+  }
+  .nav__cta { justify-content: center; }
+  .nav__toggle {
+    display: grid; place-items: center;
+    width: 2.9rem; height: 2.9rem;
+    border: 1px solid rgba(229, 153, 3, .35);
+    margin-left: auto;
+    order: 3;
+  }
+  .nav__toggle-linea, .nav__toggle-linea::before, .nav__toggle-linea::after {
+    content: ""; display: block;
+    width: 1.25rem; height: 1.5px;
+    background: var(--oro);
+    transition: transform .35s var(--curva), opacity .3s;
+  }
+  .nav__toggle-linea { position: relative; }
+  .nav__toggle-linea::before { position: absolute; top: -6px; }
+  .nav__toggle-linea::after { position: absolute; top: 6px; }
+  .nav__toggle[aria-expanded="true"] .nav__toggle-linea { background: transparent; }
+  .nav__toggle[aria-expanded="true"] .nav__toggle-linea::before { transform: translateY(6px) rotate(45deg); }
+  .nav__toggle[aria-expanded="true"] .nav__toggle-linea::after { transform: translateY(-6px) rotate(-45deg); }
+}
+
 /* ---------- 21. Responsive ---------- */
 @media (max-width: 1080px) {
   .indice-flotante { display: none; }
