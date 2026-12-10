@@ -625,6 +625,9 @@ em { font-style: italic; }
   display: flex; flex-wrap: wrap; gap: 1rem;
   margin-top: 2.4rem;
 }
+/* pareja de botones que se mantiene junta dentro de una fila de acciones */
+.acciones-par { display: flex; flex-wrap: wrap; gap: 1rem; flex-basis: 100%; }
+
 .hero__datos {
   position: relative;
   width: min(100% - 2 * var(--gutter), var(--ancho));
