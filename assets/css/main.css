@@ -546,6 +546,7 @@ em { font-style: italic; }
   text-decoration: none; padding: .45rem 0;
   border-bottom: 1px solid transparent;
   transition: color .3s, border-color .3s;
+  white-space: nowrap;
 }
 .nav__lista a:hover, .nav__lista a[aria-current="true"] { color: var(--oro); border-color: var(--oro); }
 .nav__cta { padding: .75rem 1.35rem; font-size: .72rem; }
