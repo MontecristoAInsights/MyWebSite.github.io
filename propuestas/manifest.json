@@ -1,0 +1,50 @@
+[
+ {
+  "file": "propuestas/ejecutiva/pantalla.pdf",
+  "title": "Propuesta Ejecutiva — Pantalla 16:9",
+  "drive_id": "1-064Lxdqyro7EySHAlaX4Voz1XZ9eJCZ",
+  "bytes": 4828085,
+  "sha256": "abd31b682166dbb1e67b3ae25bb6dc2f7296547fd55d1277d08823b5801b2af3",
+  "pages_estimate": 7
+ },
+ {
+  "file": "propuestas/ejecutiva/movil.pdf",
+  "title": "Propuesta Ejecutiva — Móvil 9:16",
+  "drive_id": "1TTIlxfgy_lWS1fwcTnyMTzCs1BdGhROH",
+  "bytes": 4825735,
+  "sha256": "8a5314fb83c2a0303491309da95664d572b7d814dd35d3baceb589e08f030f04",
+  "pages_estimate": 7
+ },
+ {
+  "file": "propuestas/operativa/pantalla.pdf",
+  "title": "Propuesta Operativa — Pantalla 16:9",
+  "drive_id": "1T7vOvVd5YcbgONKhc5H-yDBxJC588lQz",
+  "bytes": 560340,
+  "sha256": "610547eb644616255dec9347efc6dbcd541459a9e6cef0c4d854aeddca3f8bb0",
+  "pages_estimate": 9
+ },
+ {
+  "file": "propuestas/operativa/movil.pdf",
+  "title": "Propuesta Operativa — Móvil 9:16",
+  "drive_id": "1y7PiJoHMozIIAHZ0ZRpCJrcUeDr0uFne",
+  "bytes": 558190,
+  "sha256": "f4c81f490eb12daa9c94f447de349b046e8a793c8d61b895bf9df1797b1c1428",
+  "pages_estimate": 9
+ },
+ {
+  "file": "propuestas/tecnico-economica/pantalla.pdf",
+  "title": "Propuesta Técnico-Económica — Pantalla 16:9",
+  "drive_id": "12peGxj5FSZHq-H0zFcUUm5MW2nlwgSi-",
+  "bytes": 587181,
+  "sha256": "cfaf8b23b0e02933307b086feb5745d28f4165ce3707de31796f389b79be2595",
+  "pages_estimate": 9
+ },
+ {
+  "file": "propuestas/tecnico-economica/movil.pdf",
+  "title": "Propuesta Técnico-Económica — Móvil 9:16",
+  "drive_id": "1TFJtTH33CwVgoX6vJXcDiNXO7U3Hw_s_",
+  "bytes": 586120,
+  "sha256": "0f5bca0c81313ca34087099759b0bc7fe9877d894fec1c6a9e440b3d9acc99fb",
+  "pages_estimate": 9
+ }
+]

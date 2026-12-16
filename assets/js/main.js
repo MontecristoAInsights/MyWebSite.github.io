@@ -1,190 +1,502 @@
-/* ============================================================
-   MA-WEB V3 · main.js
-   Mejora progresiva: sin JS el contenido completo permanece.
-   ============================================================ */
-(function () {
-  'use strict';
+// EVOS · motor de la experiencia: estado, audio único, navegación, lectura y
+// transcripciones. Reloj maestro: HTMLAudioElement.currentTime (sin cronómetros
+// paralelos). Sin dependencias externas. Sin telemetría.
 
-  var reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+import { SCENES, beatIndexAt } from './scenes.js';
+import { createSvgMotion } from './motion.js';
 
-  /* ---------- 1. Menú móvil ---------- */
-  var toggle = document.getElementById('navToggle');
-  var nav = document.getElementById('nav');
-  if (toggle && nav) {
-    toggle.addEventListener('click', function () {
-      var abierto = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!abierto));
-      nav.classList.toggle('is-open', !abierto);
-    });
-    nav.addEventListener('click', function (e) {
-      if (e.target.closest('a')) {
-        toggle.setAttribute('aria-expanded', 'false');
-        nav.classList.remove('is-open');
-      }
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
-        toggle.setAttribute('aria-expanded', 'false');
-        nav.classList.remove('is-open');
-        toggle.focus();
+const root = document.documentElement;
+const $ = (sel, el = document) => el.querySelector(sel);
+const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
+
+const track = $('#track');
+const sceneEls = $$('.scene');
+const railItems = $$('.rail-item');
+const railBars = railItems.map((b) => b.querySelector('.rail-progress i'));
+const prevBtn = $('#prev-btn');
+const nextBtn = $('#next-btn');
+const sceneCount = $('#scene-count');
+const playBtn = $('#play-btn');
+const playLabel = $('#play-label');
+const iconPlay = $('.icon-play', playBtn);
+const iconPause = $('.icon-pause', playBtn);
+const nowKicker = $('#now-kicker');
+const nowTitle = $('#now-title');
+const seek = $('#seek');
+const tCur = $('#t-cur');
+const tDur = $('#t-dur');
+const autoContinue = $('#auto-continue');
+const transcriptBtn = $('#transcript-btn');
+const dock = $('#dock');
+const dialog = $('#transcript-dialog');
+const tdBody = $('#td-body');
+const tdTitle = $('#td-title');
+const tdKicker = $('#td-kicker');
+const tdClose = $('#td-close');
+const srStatus = $('#sr-status');
+const motionToggles = $$('[data-motion-toggle]');
+const beatIndexEls = $$('[data-beat-index]');
+const beatCaptionEls = $$('[data-beat-caption]');
+const stageShell = $('#stage-shell');
+const experience = $('#experiencia-evos');
+const article = $('#conocer-evos');
+const moreLink = $('#saber-mas');
+const mediaReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+const pad2 = (n) => String(n).padStart(2, '0');
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const fmt = (sec) => {
+  if (!Number.isFinite(sec) || sec < 0) return '0:00';
+  const s = Math.floor(sec + 0.0001);
+  return `${Math.floor(s / 60)}:${pad2(s % 60)}`;
+};
+
+const state = {
+  index: 0,
+  playing: false,
+  continuous: false,
+  userReduced: mediaReduced.matches,
+  reading: false,
+  scrubbing: false,
+  lastBeat: -1,
+  booted: false,
+};
+
+// Reproductor único (un solo HTMLAudioElement para las ocho pistas)
+const audio = new Audio();
+audio.preload = 'metadata';
+const canMp4 = audio.canPlayType('audio/mp4') !== '' || audio.canPlayType('audio/mp4; codecs="mp4a.40.2"') !== '';
+const prefetchCache = new Map();
+
+const motions = sceneEls.map((el, i) =>
+  createSvgMotion(el.querySelector('.scene-svg'), SCENES[i].beats, SCENES[i].audio.duration)
+);
+
+const srcFor = (scene) => (canMp4 ? scene.audio.m4a : scene.audio.ogg);
+const effectiveReduced = () => mediaReduced.matches || state.userReduced;
+
+let rafId = 0;
+let announceTimer = 0;
+
+function announce(msg) {
+  if (!srStatus) return;
+  clearTimeout(announceTimer);
+  srStatus.textContent = '';
+  announceTimer = setTimeout(() => { srStatus.textContent = msg; }, 40);
+}
+
+function setPlayUI(playing, extraLabel) {
+  state.playing = playing;
+  iconPlay.hidden = playing;
+  iconPause.hidden = !playing;
+  playLabel.textContent = extraLabel || (playing ? 'Pausar' : 'Reproducir');
+  playBtn.setAttribute('aria-label', playing ? 'Pausar el audio de la escena' : 'Reproducir el audio de la escena');
+  dock.classList.toggle('is-playing', playing);
+}
+
+function updateSeekFill(ratio) {
+  const pct = clamp(ratio, 0, 1) * 100;
+  seek.style.setProperty('--fill', `${pct.toFixed(2)}%`);
+}
+
+function frame(t) {
+  const i = state.index;
+  const sc = SCENES[i];
+  const time = Number.isFinite(t) ? t : 0;
+  const bi = beatIndexAt(sc, time);
+
+  if (bi !== state.lastBeat) {
+    state.lastBeat = bi;
+    const idxEl = beatIndexEls[i];
+    const capEl = beatCaptionEls[i];
+    if (idxEl) idxEl.textContent = `${pad2(bi + 1)} / ${pad2(sc.beats.length)}`;
+    if (capEl) capEl.textContent = sc.beats[bi].caption;
+  }
+
+  tCur.textContent = fmt(time);
+  const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : sc.audio.duration;
+  if (!state.scrubbing) {
+    seek.value = String(Math.min(time, dur || time));
+  }
+  const ratio = dur ? time / dur : 0;
+  updateSeekFill(ratio);
+  seek.setAttribute('aria-valuetext', `${fmt(time)} de ${fmt(dur)}`);
+  if (railBars[i]) railBars[i].style.transform = `scaleX(${clamp(ratio, 0, 1).toFixed(3)})`;
+
+  motions[i].update(time, { reduced: effectiveReduced() });
+}
+
+function startLoop() {
+  cancelAnimationFrame(rafId);
+  const tick = () => {
+    if (!state.playing) return;
+    frame(audio.currentTime);
+    rafId = requestAnimationFrame(tick);
+  };
+  rafId = requestAnimationFrame(tick);
+}
+function stopLoop() { cancelAnimationFrame(rafId); }
+
+function showAudioMessage(msg) {
+  const capEl = beatCaptionEls[state.index];
+  if (capEl) capEl.textContent = msg;
+  announce(msg);
+}
+
+async function play() {
+  if (!audio.src) return;
+  const sc = SCENES[state.index];
+  const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : sc.audio.duration;
+  try {
+    if (audio.ended || (audio.currentTime >= dur - 0.08 && dur > 0)) {
+      audio.currentTime = 0;
+    }
+    await audio.play();
+  } catch (err) {
+    setPlayUI(false);
+    showAudioMessage('No se pudo iniciar el audio. Pulsa «Reproducir» otra vez o revisa el volumen del sistema.');
+  }
+}
+
+function pause() {
+  if (!audio.paused) audio.pause();
+}
+
+function setContinuous(on, { silent = false } = {}) {
+  state.continuous = !!on;
+  autoContinue.checked = !!on;
+  if (!silent) {
+    announce(on
+      ? 'Continuación automática activada. Al terminar cada audio se avanzará a la escena siguiente.'
+      : 'Continuación automática desactivada.');
+  }
+}
+
+function setScene(i, opts = {}) {
+  const { autoplay = false, userInitiated = false, initial = false, silent = false } = opts;
+  const target = clamp(i, 0, SCENES.length - 1);
+  const changed = target !== state.index || initial;
+
+  if (changed && userInitiated && state.continuous) {
+    setContinuous(false, { silent: true });
+    announce('Navegación manual: continuación automática desactivada.');
+  }
+  if (changed && !userInitiated && !initial) {
+    // avance automático o programático: no altera el modo continuo
+  }
+
+  state.index = target;
+  state.lastBeat = -1;
+  const sc = SCENES[target];
+
+  track.style.transform = `translateX(${-100 * target}%)`;
+
+  sceneEls.forEach((el, j) => {
+    const active = j === target;
+    if (active) {
+      el.removeAttribute('inert');
+      el.removeAttribute('aria-hidden');
+    } else {
+      el.setAttribute('inert', '');
+      el.setAttribute('aria-hidden', 'true');
+    }
+  });
+
+  railItems.forEach((btn, j) => {
+    if (j === target) btn.setAttribute('aria-current', 'step');
+    else btn.removeAttribute('aria-current');
+    if (railBars[j]) railBars[j].style.transform = 'scaleX(0)';
+  });
+
+  prevBtn.disabled = target === 0;
+  nextBtn.disabled = target === SCENES.length - 1;
+  nowKicker.textContent = `Escena ${target + 1} de 8`;
+  nowTitle.textContent = sc.nav;
+  sceneCount.textContent = `Escena ${target + 1} de 8`;
+
+  audio.pause();
+  setPlayUI(false);
+  audio.src = srcFor(sc);
+  audio.load();
+  seek.value = '0';
+  seek.max = String(sc.audio.duration);
+  tCur.textContent = '0:00';
+  tDur.textContent = fmt(sc.audio.duration);
+  updateSeekFill(0);
+  delete dock.dataset.buffering;
+
+  frame(0);
+
+  if (!silent) announce(`Escena ${target + 1} de 8: ${sc.nav}`);
+  if (autoplay) {
+    play().then(() => {
+      if (audio.paused && state.continuous) {
+        setContinuous(false, { silent: true });
+        showAudioMessage('El navegador pidió un clic para continuar. Pulsa «Reproducir».');
       }
     });
   }
+}
 
-  /* ---------- 2. Espiral EVOS (Arquímedes, nodos equiespaciados) ---------- */
-  var trazo = document.getElementById('espiralTrazo');
-  var nodos = document.getElementById('espiralNodos');
-  if (trazo && nodos) {
-    var cx = 280, cy = 280, vueltas = 2.35, rMin = 34, rMax = 246, muestras = 900;
-    var pts = [], i, t, ang, r, x, y;
-    for (i = 0; i <= muestras; i++) {
-      t = i / muestras;
-      ang = t * vueltas * 2 * Math.PI - Math.PI / 2;
-      r = rMin + (rMax - rMin) * t;
-      x = cx + r * Math.cos(ang);
-      y = cy + r * Math.sin(ang);
-      pts.push([x, y]);
-    }
-    var d = 'M' + pts.map(function (p) { return p[0].toFixed(2) + ' ' + p[1].toFixed(2); }).join(' L');
-    trazo.setAttribute('d', d);
-    var largo = trazo.getTotalLength();
-    trazo.style.setProperty('--espiral-largo', largo);
+const prefetched = new Set();
+function schedulePrefetch(i) {
+  // Sólo se adelanta la pista siguiente cuando el visitante ya decidió escuchar.
+  if (i >= SCENES.length - 1) return;
+  const url = srcFor(SCENES[i + 1]);
+  if (prefetched.has(url)) return;
+  prefetched.add(url);
+  window.setTimeout(() => {
+    if (prefetchCache.size > 2) prefetchCache.clear();
+    try {
+      const a = new Audio();
+      a.preload = 'auto';
+      a.src = url;
+      prefetchCache.set(url, a);
+    } catch { /* prefetch opcional */ }
+  }, 900);
+}
 
-    /* 6 nodos equiespaciados por longitud de arco */
-    for (var n = 0; n < 6; n++) {
-      var p = trazo.getPointAtLength(largo * (0.1 + 0.16 * n));
-      var c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      c.setAttribute('cx', p.x.toFixed(2));
-      c.setAttribute('cy', p.y.toFixed(2));
-      c.setAttribute('r', '7');
-      c.setAttribute('data-fase', String(n + 1));
-      c.style.transitionDelay = (0.9 + 0.18 * n) + 's';
-      nodos.appendChild(c);
-    }
-
-    /* sincronía nodo ↔ fase */
-    var fases = document.querySelectorAll('.fase');
-    function marcar(nFase, activo) {
-      fases.forEach(function (f) {
-        if (f.getAttribute('data-fase') === String(nFase)) f.classList.toggle('is-activa', activo);
-      });
-      nodos.querySelectorAll('circle').forEach(function (c) {
-        if (c.getAttribute('data-fase') === String(nFase)) c.setAttribute('r', activo ? '11' : '7');
-      });
-    }
-    fases.forEach(function (f) {
-      var nFase = f.getAttribute('data-fase');
-      f.addEventListener('mouseenter', function () { marcar(nFase, true); });
-      f.addEventListener('mouseleave', function () { marcar(nFase, false); });
-      f.addEventListener('focusin', function () { marcar(nFase, true); });
-      f.addEventListener('focusout', function () { marcar(nFase, false); });
-    });
-    nodos.querySelectorAll('circle').forEach(function (c) {
-      var nFase = c.getAttribute('data-fase');
-      c.addEventListener('mouseenter', function () { marcar(nFase, true); });
-      c.addEventListener('mouseleave', function () { marcar(nFase, false); });
-    });
+function handleEnded() {
+  const sc = SCENES[state.index];
+  frame(sc.audio.duration);
+  if (state.continuous && !state.reading && state.index < SCENES.length - 1) {
+    const next = state.index + 1;
+    setScene(next, { autoplay: true, silent: false });
+  } else if (state.index === SCENES.length - 1) {
+    if (state.continuous) setContinuous(false, { silent: true });
+    announce('Fin del recorrido EVOS. Puedes leer «Saber más sobre EVOS» o repetir cualquier escena.');
+    const capEl = beatCaptionEls[state.index];
+    if (capEl) capEl.textContent = 'Fin del recorrido. Puedes volver a cualquier escena o leer «Saber más sobre EVOS».';
   }
+}
 
-  /* ---------- 3. Revelados por intersección ---------- */
-  if ('IntersectionObserver' in window && !reducido) {
-    var objetivos = document.querySelectorAll(
-      '.titulo-seccion, .lead, .inventario, .nota-editorial, .cita, .entrada, ' +
-      '.entrada-baja, .metodo__texto, .fases, .pilares, .capacidad, .ficha, .pasos-tec, .alcance-tec, ' +
-      '.antecedentes, .cierre-cita, .nota-honesta, .faq, .cierre'
-    );
-    var obs = new IntersectionObserver(function (entradas) {
-      entradas.forEach(function (e) {
-        if (e.isIntersecting) {
-          e.target.classList.add('is-visible');
-          obs.unobserve(e.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    objetivos.forEach(function (el) {
-      el.classList.add('revelar');
-      obs.observe(el);
-    });
+// ---------- Eventos del audio ----------
+audio.addEventListener('loadedmetadata', () => {
+  if (Number.isFinite(audio.duration) && audio.duration > 0) {
+    seek.max = String(audio.duration);
+    tDur.textContent = fmt(audio.duration);
+  }
+  frame(audio.currentTime || 0);
+});
+audio.addEventListener('play', () => {
+  setPlayUI(true);
+  startLoop();
+});
+audio.addEventListener('pause', () => {
+  setPlayUI(false);
+  stopLoop();
+  frame(audio.currentTime || 0);
+});
+audio.addEventListener('timeupdate', () => {
+  if (!state.playing) frame(audio.currentTime || 0);
+});
+audio.addEventListener('ended', handleEnded);
+audio.addEventListener('waiting', () => { dock.dataset.buffering = 'true'; });
+audio.addEventListener('playing', () => { delete dock.dataset.buffering; schedulePrefetch(state.index); });
+audio.addEventListener('canplay', () => { delete dock.dataset.buffering; });
+audio.addEventListener('error', () => {
+  if (!audio.src) return;
+  setPlayUI(false);
+  stopLoop();
+  showAudioMessage('No se pudo cargar el audio de esta escena. Puedes leer la transcripción o pasar a la siguiente escena.');
+});
 
-    /* red de seguridad: lo que ya está en pantalla se revela sin esperar al observador.
-       Evita texto invisible si el navegador difiere las notificaciones (pestaña en segundo
-       plano, captura automatizada, IO limitado) o si el observador no llega a disparar. */
-    function revelarEnPantalla() {
-      var vh = window.innerHeight || 800;
-      objetivos.forEach(function (el) {
-        if (el.classList.contains('is-visible')) return;
-        var r = el.getBoundingClientRect();
-        if (r.top < vh * 0.92 && r.bottom > 0) el.classList.add('is-visible');
-      });
+// ---------- Controles ----------
+playBtn.addEventListener('click', () => {
+  if (state.playing) pause();
+  else play();
+});
+
+prevBtn.addEventListener('click', () => setScene(state.index - 1, { userInitiated: true }));
+nextBtn.addEventListener('click', () => setScene(state.index + 1, { userInitiated: true }));
+
+railItems.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const target = parseInt(btn.getAttribute('data-goto'), 10);
+    if (target === state.index) {
+      // repetir la escena activa desde el inicio, sin cambiar de escena
+      if (state.playing) {
+        audio.currentTime = 0; frame(0);
+      } else {
+        setScene(target, { userInitiated: true, silent: true });
+      }
+      return;
     }
-    if (document.readyState === 'complete') revelarEnPantalla();
-    else window.addEventListener('load', revelarEnPantalla);
-    requestAnimationFrame(revelarEnPantalla);
-    setTimeout(revelarEnPantalla, 700);
+    setScene(target, { userInitiated: true });
+  });
+});
 
-    var espiral = document.getElementById('espiral');
-    if (espiral) {
-      var obsEsp = new IntersectionObserver(function (es) {
-        es.forEach(function (e) {
-          if (e.isIntersecting) {
-            e.target.classList.add('is-visible');
-            obsEsp.unobserve(e.target);
-          }
-        });
-      }, { threshold: 0.25 });
-      obsEsp.observe(espiral);
+seek.addEventListener('input', () => {
+  state.scrubbing = true;
+  const val = parseFloat(seek.value);
+  if (Number.isFinite(val)) {
+    if (audio.readyState >= 1) {
+      try { audio.currentTime = val; } catch { /* noop */ }
     }
+    frame(val);
+  }
+});
+seek.addEventListener('change', () => {
+  state.scrubbing = false;
+  frame(audio.currentTime || parseFloat(seek.value) || 0);
+  announce(`Posición: ${fmt(audio.currentTime || 0)}`);
+});
+
+autoContinue.addEventListener('change', () => {
+  if (autoContinue.checked) {
+    setContinuous(true);
+    if (!state.playing) play();
   } else {
-    var esp = document.getElementById('espiral');
-    if (esp) esp.classList.add('is-visible');
+    setContinuous(false);
   }
+});
 
-  /* ---------- 5. Filtro del catálogo por circunstancia ---------- */
-  var filtro = document.getElementById('filtro');
-  if (filtro) {
-    var chips = filtro.querySelectorAll('.chip');
-    var areas = document.querySelectorAll('.universo .area');
-    var conteo = document.getElementById('filtroConteo');
-    chips.forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        var val = chip.getAttribute('data-circ');
-        chips.forEach(function (c) {
-          var on = c === chip;
-          c.classList.toggle('is-activa', on);
-          c.setAttribute('aria-pressed', String(on));
-        });
-        var visibles = 0;
-        areas.forEach(function (a) {
-          var ok = val === 'todas' || (a.getAttribute('data-circ') || '').indexOf(val) !== -1;
-          a.hidden = !ok;
-          if (ok) visibles += 1;
-        });
-        if (conteo) conteo.textContent = visibles + (visibles === 1 ? ' área' : ' áreas');
-      });
-    });
-  }
+motionToggles.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    state.userReduced = !state.userReduced;
+    motionToggles.forEach((b) => b.setAttribute('aria-pressed', String(state.userReduced)));
+    root.dataset.reducedMotion = state.userReduced ? 'true' : 'false';
+    frame(audio.currentTime || 0);
+    announce(state.userReduced ? 'Vista estática activada: el escenario muestra etapas sin animación.' : 'Animación sincronizada activada.');
+  });
+});
 
-  /* ---------- 4. Índice flotante y navegación activa ---------- */
-  var secciones = document.querySelectorAll('main section[data-indice]');
-  var idxNum = document.getElementById('indiceNum');
-  var idxNombre = document.getElementById('indiceNombre');
-  var enlaces = document.querySelectorAll('.nav__lista a');
-  if (secciones.length && 'IntersectionObserver' in window) {
-    var actual = '';
-    var obsSec = new IntersectionObserver(function (entradas) {
-      entradas.forEach(function (e) {
-        if (e.isIntersecting && e.target.id !== actual) {
-          actual = e.target.id;
-          if (idxNum) idxNum.textContent = e.target.getAttribute('data-indice');
-          if (idxNombre) idxNombre.textContent = e.target.getAttribute('data-nombre');
-          enlaces.forEach(function (a) {
-            var destino = a.getAttribute('href').slice(1);
-            if (destino === actual) a.setAttribute('aria-current', 'true');
-            else a.removeAttribute('aria-current');
-          });
-        }
-      });
-    }, { rootMargin: '-40% 0px -50% 0px' });
-    secciones.forEach(function (s) { obsSec.observe(s); });
+mediaReduced.addEventListener('change', (e) => {
+  state.userReduced = e.matches;
+  motionToggles.forEach((b) => b.setAttribute('aria-pressed', String(e.matches)));
+  root.dataset.reducedMotion = e.matches ? 'true' : 'false';
+  frame(audio.currentTime || 0);
+});
+
+// ---------- Teclado dentro de la experiencia ----------
+function focusWithinExperience(target) {
+  if (target && target.closest && target.closest('.experience')) return true;
+  const active = document.activeElement;
+  if (active && active !== document.body) return false;
+  const r = experience.getBoundingClientRect();
+  return r.top < window.innerHeight * 0.6 && r.bottom > 120;
+}
+
+document.addEventListener('keydown', (e) => {
+  const t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+  if (dialog && dialog.open) return;
+  if (!focusWithinExperience(t)) return;
+  if (e.key === 'ArrowRight') {
+    if (state.index < SCENES.length - 1) { e.preventDefault(); setScene(state.index + 1, { userInitiated: true }); }
+  } else if (e.key === 'ArrowLeft') {
+    if (state.index > 0) { e.preventDefault(); setScene(state.index - 1, { userInitiated: true }); }
+  } else if (e.key === 'Home') {
+    e.preventDefault(); setScene(0, { userInitiated: true });
+  } else if (e.key === 'End') {
+    e.preventDefault(); setScene(SCENES.length - 1, { userInitiated: true });
   }
-})();
+});
+
+// ---------- Gesto horizontal (opcional; no intercepta scroll vertical) ----------
+let swipe = null;
+stageShell.addEventListener('pointerdown', (e) => {
+  if (e.pointerType === 'mouse') return;
+  swipe = { id: e.pointerId, x: e.clientX, y: e.clientY };
+});
+stageShell.addEventListener('pointerup', (e) => {
+  if (!swipe || swipe.id !== e.pointerId) return;
+  const dx = e.clientX - swipe.x;
+  const dy = e.clientY - swipe.y;
+  swipe = null;
+  if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+    if (dx < 0 && state.index < SCENES.length - 1) setScene(state.index + 1, { userInitiated: true });
+    else if (dx > 0 && state.index > 0) setScene(state.index - 1, { userInitiated: true });
+  }
+});
+stageShell.addEventListener('pointercancel', () => { swipe = null; });
+
+// ---------- Detalles de propuestas ----------
+const propDetails = $$('.dock details.prop');
+propDetails.forEach((d) => {
+  d.addEventListener('toggle', () => {
+    if (d.open) propDetails.forEach((o) => { if (o !== d) o.open = false; });
+  });
+});
+document.addEventListener('click', (e) => {
+  if (!(e.target instanceof Element) || !e.target.closest('details.prop')) {
+    propDetails.forEach((o) => { o.open = false; });
+  }
+});
+
+// ---------- Transcripción (diálogo) ----------
+function openTranscript() {
+  const i = state.index;
+  const sc = SCENES[i];
+  const src = document.getElementById(`transcripcion-${i}`);
+  tdKicker.textContent = `Escena ${i + 1} de 8 · ${sc.nav}`;
+  tdTitle.textContent = sc.title;
+  tdBody.innerHTML = src ? src.querySelector('.tr-body').innerHTML : '';
+  if (typeof dialog.showModal === 'function') dialog.showModal();
+  else dialog.setAttribute('open', '');
+}
+transcriptBtn.addEventListener('click', openTranscript);
+tdClose.addEventListener('click', () => dialog.close());
+dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+dialog.addEventListener('close', () => transcriptBtn.focus({ preventScroll: true }));
+
+// ---------- Lectura «Saber más» ----------
+function enterReading({ fromLink = false } = {}) {
+  state.reading = true;
+  const wasActive = state.playing || state.continuous;
+  if (state.playing) audio.pause();
+  if (state.continuous) setContinuous(false, { silent: true });
+  if (wasActive || fromLink) announce('Audio pausado; ahora lees la información completa de EVOS.');
+}
+
+$$('a[href="#conocer-evos"]').forEach((a) => {
+  a.addEventListener('click', () => {
+    enterReading({ fromLink: true });
+    window.setTimeout(() => { try { article.focus({ preventScroll: true }); } catch { /* noop */ } }, 450);
+  });
+});
+
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    for (const en of entries) {
+      if (en.target !== article) continue;
+      if (en.isIntersecting && en.intersectionRatio >= 0.16) {
+        if (!state.reading) enterReading();
+      } else if (!en.isIntersecting && state.reading) {
+        state.reading = false;
+      }
+    }
+  }, { threshold: [0, 0.16, 0.35] });
+  io.observe(article);
+}
+
+// ---------- Pestaña oculta: pausa sin perder estado ----------
+let hiddenWasPlaying = false;
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    hiddenWasPlaying = state.playing;
+    if (state.playing) audio.pause();
+  } else if (hiddenWasPlaying) {
+    hiddenWasPlaying = false;
+    if (!state.reading) play();
+  }
+});
+
+// ---------- Arranque ----------
+function boot() {
+  if (state.booted) return;
+  state.booted = true;
+  motionToggles.forEach((b) => b.setAttribute('aria-pressed', String(state.userReduced)));
+  if (state.userReduced) root.dataset.reducedMotion = 'true';
+  root.classList.add('evos-ready');
+  setScene(0, { initial: true, silent: true });
+  announce('Experiencia EVOS lista. Escena 1 de 8: Introducción. Pulsa Reproducir para escuchar el audio.');
+}
+boot();
+
+// Exponer estado mínimo para pruebas (solo lectura; sin datos sensibles)
+window.__EVOS__ = {
+  get state() { return { ...state }; },
+  get scenes() { return SCENES.map((s) => ({ id: s.id, nav: s.nav, duration: s.audio.duration, beats: s.beats.length })); },
+  audio,
+};
