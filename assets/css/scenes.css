@@ -2,6 +2,7 @@
    EVOS · escenarios SVG — tipografía, nodos, líneas y estados de movimiento
    ========================================================================= */
 .scene-svg { user-select: none; }
+.scene-svg--m { display: none; }
 .scene-svg text { font-family: var(--texto); fill: var(--tinta); }
 .scene-svg .k { font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 1.8px; text-transform: uppercase; fill: var(--granate); }
 .scene-svg .lab { font-size: 16px; font-weight: 600; fill: var(--petroleo); }
@@ -51,3 +52,19 @@ html[data-reduced-motion="true"] .scene-svg .pulse { animation: none; }
 /* En modo estático (sin JS o «Vista estática») los elementos con data-in se
    muestran completos; JS controla opacidad/desplazamiento en cada cuadro. */
 .scene-svg g, .scene-svg path, .scene-svg rect, .scene-svg circle, .scene-svg ellipse { will-change: auto; }
+
+/* ---------- v10: profundidad, gradientes editoriales y foco ---------- */
+.scene-svg { background: radial-gradient(130% 100% at 50% 0%, #FFFEFA 0%, #FCF8F0 55%, #F8F2E6 100%); }
+.scene-svg .box, .scene-svg .box-soft, .scene-svg .box-gold, .scene-svg .box-wine,
+.scene-svg .box-dark, .scene-svg .box-dash, .scene-svg .box-gold-dash {
+  filter: drop-shadow(0 5px 9px rgba(27, 47, 56, .10));
+}
+.scene-svg .box-dark { fill: url(#gDark); }
+.scene-svg .box-soft { fill: url(#gPaper); }
+.scene-svg .box-gold { fill: url(#gGold); stroke-width: 1.7; }
+.scene-svg .box-wine { fill: url(#gWine); }
+.scene-svg [data-pop] { transform-box: fill-box; transform-origin: center; }
+.scene-svg .ttl, .scene-svg .ttl-s, .scene-svg .ttl-w { letter-spacing: -.012em; }
+.scene-svg .is-live .box, .scene-svg .is-live .box-soft, .scene-svg .is-live .box-gold, .scene-svg .is-live .box-wine { stroke: var(--oro); stroke-width: 1.8px; }
+.scene-svg .is-live .box-dark { stroke: rgba(229, 153, 3, .9); stroke-width: 1.6px; }
+.scene-svg .is-live .sub:not(.on-dark-sub), .scene-svg .is-live .sub-s:not(.on-dark-sub) { fill: #3E5157; }

@@ -268,3 +268,30 @@
   .astat span { font-size: .56rem; }
   .faq-item, .aobj-i, .timeline li { padding-left: 38px; }
 }
+
+/* ---------- Regresar al índice al final de cada sección (v15) ---------- */
+.toc { scroll-margin-top: 86px; }
+.asec-back {
+  margin: clamp(22px, 3vw, 34px) 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(34, 51, 59, .16);
+  display: flex;
+  justify-content: flex-end;
+}
+.asec-back a {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: .62rem; font-weight: 500;
+  letter-spacing: .14em; text-transform: uppercase; text-decoration: none;
+  color: var(--granate); padding: 4px 2px 3px; border-bottom: 1px solid transparent;
+  transition: color .2s, border-color .2s;
+}
+.asec-back a::before { content: "↑"; font-size: .86rem; line-height: 1; letter-spacing: 0; }
+.asec-back a:hover, .asec-back a:focus-visible { color: var(--petroleo); border-bottom-color: currentColor; }
+.asec--opening .asec-back, .asec--dark .asec-back { border-top-color: rgba(245, 240, 230, .22); }
+.asec--opening .asec-back a, .asec--dark .asec-back a { color: var(--oro-claro); }
+.asec--opening .asec-back a:hover, .asec--opening .asec-back a:focus-visible,
+.asec--dark .asec-back a:hover, .asec--dark .asec-back a:focus-visible { color: var(--marfil); border-bottom-color: currentColor; }
+@media (max-width: 640px) {
+  .toc { scroll-margin-top: 76px; }
+  .asec-back a { font-size: .58rem; letter-spacing: .1em; }
+}

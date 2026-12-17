@@ -12,6 +12,7 @@ const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
 const track = $('#track');
 const sceneEls = $$('.scene');
 const railItems = $$('.rail-item');
+const railList = $('#rail-list');
 const railBars = railItems.map((b) => b.querySelector('.rail-progress i'));
 const prevBtn = $('#prev-btn');
 const nextBtn = $('#next-btn');
@@ -43,6 +44,32 @@ const article = $('#conocer-evos');
 const moreLink = $('#saber-mas');
 const mediaReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+// Alto real de la cabecera para la experiencia tipo aplicación en móvil (v9)
+const headerEl = $('.site-header');
+const syncHdrH = () => root.style.setProperty('--hdr-h', ((headerEl && headerEl.offsetHeight) || 56) + 'px');
+syncHdrH();
+window.addEventListener('resize', syncHdrH);
+window.addEventListener('orientationchange', syncHdrH);
+
+// Gestos: deslizar horizontalmente sobre la escena para cambiar de escena
+const swipeArea = $('.track-viewport');
+if (swipeArea) {
+  let sx = 0, sy = 0;
+  swipeArea.addEventListener('touchstart', (e) => {
+    const t = e.changedTouches && e.changedTouches[0];
+    if (t) { sx = t.clientX; sy = t.clientY; }
+  }, { passive: true });
+  swipeArea.addEventListener('touchend', (e) => {
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!t) return;
+    const dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      const target = dx < 0 ? nextBtn : prevBtn;
+      if (target) target.click();
+    }
+  }, { passive: true });
+}
+
 const pad2 = (n) => String(n).padStart(2, '0');
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const fmt = (sec) => {
@@ -69,7 +96,9 @@ const canMp4 = audio.canPlayType('audio/mp4') !== '' || audio.canPlayType('audio
 const prefetchCache = new Map();
 
 const motions = sceneEls.map((el, i) =>
-  createSvgMotion(el.querySelector('.scene-svg'), SCENES[i].beats, SCENES[i].audio.duration)
+  Array.from(el.querySelectorAll('.scene-svg')).map((svg) =>
+    createSvgMotion(svg, SCENES[i].beats, SCENES[i].audio.duration)
+  )
 );
 
 const srcFor = (scene) => (canMp4 ? scene.audio.m4a : scene.audio.ogg);
@@ -123,7 +152,7 @@ function frame(t) {
   seek.setAttribute('aria-valuetext', `${fmt(time)} de ${fmt(dur)}`);
   if (railBars[i]) railBars[i].style.transform = `scaleX(${clamp(ratio, 0, 1).toFixed(3)})`;
 
-  motions[i].update(time, { reduced: effectiveReduced() });
+  for (const mo of motions[i]) mo.update(time, { reduced: effectiveReduced() });
 }
 
 function startLoop() {
@@ -172,6 +201,31 @@ function setContinuous(on, { silent = false } = {}) {
   }
 }
 
+// Sonido sutil de cambio de diapositiva
+const slideSfx = new Audio('audio/ui/slide.mp3?v=2');
+slideSfx.preload = 'auto';
+slideSfx.volume = 0.42;
+function playSlideSound() {
+  try {
+    slideSfx.currentTime = 0;
+    const p = slideSfx.play();
+    if (p && typeof p.catch === 'function') p.catch(() => {});
+  } catch { /* sin sonido: no interrumpir */ }
+}
+
+// Mantener visible en el riel horizontal la escena activa (móvil)
+function syncRailToActive(idx) {
+  if (!railList || railList.scrollWidth <= railList.clientWidth + 2) return;
+  const btn = railItems[idx];
+  if (!btn) return;
+  const lr = railList.getBoundingClientRect();
+  const br = btn.getBoundingClientRect();
+  const delta = (br.left + br.width / 2) - (lr.left + lr.width / 2);
+  const max = railList.scrollWidth - railList.clientWidth;
+  const left = Math.max(0, Math.min(railList.scrollLeft + delta, max));
+  try { railList.scrollTo({ left, behavior: 'smooth' }); } catch { railList.scrollLeft = left; }
+}
+
 function setScene(i, opts = {}) {
   const { autoplay = false, userInitiated = false, initial = false, silent = false } = opts;
   const target = clamp(i, 0, SCENES.length - 1);
@@ -188,6 +242,7 @@ function setScene(i, opts = {}) {
   state.index = target;
   state.lastBeat = -1;
   const sc = SCENES[target];
+  if (changed && !initial) playSlideSound();
 
   track.style.transform = `translateX(${-100 * target}%)`;
 
@@ -207,6 +262,7 @@ function setScene(i, opts = {}) {
     else btn.removeAttribute('aria-current');
     if (railBars[j]) railBars[j].style.transform = 'scaleX(0)';
   });
+  syncRailToActive(target);
 
   prevBtn.disabled = target === 0;
   nextBtn.disabled = target === SCENES.length - 1;
@@ -500,3 +556,98 @@ window.__EVOS__ = {
   get scenes() { return SCENES.map((s) => ({ id: s.id, nav: s.nav, duration: s.audio.duration, beats: s.beats.length })); },
   audio,
 };
+
+// Aviso universal de «hay más a la derecha»: degradado + botón con chevrón en el borde donde se corta el contenido
+function initScrollHints() {
+  const groups = [
+    ['.rail-list', 'Ver más escenas a la derecha'],
+    ['.dock-toggles', 'Ver más controles a la derecha'],
+    ['.aruta', 'Ver más estadios a la derecha'],
+  ];
+  groups.forEach(([sel, label]) => {
+    $$(sel).forEach((el) => {
+      if (el.dataset.hs) return;
+      const wrap = document.createElement('div');
+      wrap.className = 'hs';
+      el.parentNode.insertBefore(wrap, el);
+      wrap.appendChild(el);
+      const fade = document.createElement('span');
+      fade.className = 'hs-fade';
+      fade.setAttribute('aria-hidden', 'true');
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'hs-btn';
+      btn.setAttribute('aria-label', label);
+      btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+      wrap.appendChild(fade);
+      wrap.appendChild(btn);
+      el.dataset.hs = '1';
+      const update = () => {
+        const max = el.scrollWidth - el.clientWidth;
+        const on = max > 2;
+        wrap.classList.toggle('is-on', on);
+        wrap.classList.toggle('at-end', on && el.scrollLeft >= max - 2);
+      };
+      el.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      btn.addEventListener('click', () => el.scrollBy({ left: Math.max(120, Math.round(el.clientWidth * 0.7)), behavior: 'smooth' }));
+      if (window.ResizeObserver) {
+        try { new ResizeObserver(update).observe(el); } catch { /* noop */ }
+      }
+      update();
+      setTimeout(update, 500);
+      setTimeout(update, 1500);
+    });
+  });
+}
+initScrollHints();
+
+// Transición suave (móvil) del tope de la página hacia la zona de diapositivas:
+// sustituye el «snap» brusco por un deslizamiento lento que deja leer el slogan.
+function initGentleApproach() {
+  const exp = $('#experiencia-evos');
+  if (!exp) return;
+  const isPhone = () => window.matchMedia('(max-width: 640px)').matches;
+  let timer = 0, raf = 0, animating = false, lastY = window.scrollY, goingDown = false;
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const animateTo = (target, dur) => {
+    animating = true;
+    const from = window.scrollY, t0 = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / dur);
+      window.scrollTo({ top: from + (target - from) * ease(p), behavior: 'instant' });
+      if (p < 1) raf = requestAnimationFrame(step);
+      else animating = false;
+    };
+    raf = requestAnimationFrame(step);
+  };
+  window.addEventListener('touchstart', () => {
+    if (animating) { cancelAnimationFrame(raf); animating = false; }
+    clearTimeout(timer);
+  }, { passive: true });
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (animating) { lastY = y; return; }
+    if (y !== lastY) { goingDown = y > lastY; lastY = y; }
+    if (!isPhone()) return;
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (!isPhone()) return;
+      const hdrH = (headerEl && headerEl.offsetHeight) || 56;
+      const target = Math.round(exp.getBoundingClientRect().top + window.scrollY - hdrH);
+      const vh = window.innerHeight;
+      const rest = target - y;
+      // Zona del tope: si el lector se queda leyendo el slogan, no se le jala
+      const topZone = Math.min(target * 0.45, 120);
+      if (y <= topZone || Math.abs(rest) <= 3) return;
+      // Mientras el área de demostración esté visible o prioritaria (mitad de pantalla):
+      // se ancla suavemente; para salir hay que insistir con un gesto mayor
+      if (rest > 0 && rest <= vh * 0.5) {
+        animateTo(target, Math.max(900, Math.min(1500, rest * 2.0)));
+      } else if (rest < 0 && -rest <= vh * 0.55) {
+        animateTo(target, Math.max(650, Math.min(1300, -rest * 1.8)));
+      }
+    }, 140);
+  }, { passive: true });
+}
+initGentleApproach();

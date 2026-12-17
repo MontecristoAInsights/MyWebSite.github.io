@@ -70,6 +70,7 @@ ul, ol { padding: 0; list-style: none; }
 .header-cta:hover { background: var(--oro-claro); }
 .header-cta svg { width: 15px; height: 15px; fill: currentColor; flex: none; }
 .header-cta:focus-visible { outline-color: var(--marfil); }
+.hdr-short { display: none; }
 @media (max-width: 900px) {
   .header-nav { display: none; }
   .header-cta { margin-left: auto; }
@@ -80,8 +81,9 @@ ul, ol { padding: 0; list-style: none; }
   .brand { gap: 10px; }
 }
 @media (max-width: 520px) {
-  .header-cta { padding: 9px; }
-  .header-cta span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+  .header-cta { padding: 8px 10px 8px 9px; font-size: .56rem; letter-spacing: .06em; gap: 6px; }
+  .header-cta .hdr-long { display: none; }
+  .header-cta .hdr-short { display: inline; }
   .brand-mc { height: 26px; }
   .brand-sep { height: 22px; }
   .brand-evos { height: 20px; }
@@ -121,7 +123,7 @@ ul, ol { padding: 0; list-style: none; }
 .hero .btn-wa { justify-self: end; }
 @media (max-width: 640px) {
   .hero-grid { grid-template-columns: 1fr; gap: 14px; }
-  .hero .btn-wa { justify-self: start; padding: 12px 17px 11px 13px; font-size: .68rem; }
+  .hero .btn-wa { justify-self: start; padding: 10px 14px 9px 12px; font-size: .62rem; gap: 8px; }
 }
 
 /* ---------- Invitación «Saber más sobre EVOS» ---------- */
@@ -169,5 +171,31 @@ ul, ol { padding: 0; list-style: none; }
 @media (max-width: 760px) { .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .footer-cols { grid-template-columns: 1fr; } }
 @media (max-width: 420px) {
-  .btn-wa { font-size: .6rem; letter-spacing: .06em; padding: 11px 13px 10px 11px; gap: 8px; }
+  .btn-wa { font-size: .58rem; letter-spacing: .05em; padding: 9px 12px 8px 10px; gap: 7px; }
 }
+
+/* ---------- Aviso universal: hay más a la derecha (se puede arrastrar) ---------- */
+.hs { position: relative; min-width: 0; }
+.hs-fade {
+  position: absolute; top: 0; right: 0; bottom: 0; width: 56px; pointer-events: none; z-index: 3;
+  background: linear-gradient(to right, transparent, var(--hs-bg, #1b2f38) 84%);
+  opacity: 0; transition: opacity .2s linear;
+}
+.hs-btn {
+  position: absolute; right: 4px; top: 50%; transform: translateY(-50%); z-index: 4;
+  width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(11, 26, 32, .35);
+  background: var(--oro); color: var(--petroleo-abismo);
+  display: grid; place-items: center; cursor: pointer; padding: 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .4);
+  opacity: 0; pointer-events: none; transition: opacity .2s linear;
+}
+.hs-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.hs.is-on:not(.at-end) .hs-fade { opacity: 1; }
+.hs.is-on:not(.at-end) .hs-btn { opacity: 1; pointer-events: auto; animation: hs-nudge 2.2s ease-in-out infinite; }
+@keyframes hs-nudge { 0%, 100% { transform: translateY(-50%) translateX(0); } 50% { transform: translateY(-50%) translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .hs-btn { animation: none !important; } }
+html[data-reduced-motion="true"] .hs-btn { animation: none; }
+.rail-wrap { --hs-bg: var(--petroleo); }
+.dock-row--audio { --hs-bg: #0F1F26; }
+.asec--opening { --hs-bg: var(--petroleo-abismo); }
+.asec--dark { --hs-bg: #132630; }
