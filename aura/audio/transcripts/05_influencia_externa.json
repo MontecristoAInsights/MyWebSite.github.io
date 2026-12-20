@@ -1,0 +1,82 @@
+{
+ "id": "05_influencia_externa",
+ "source_wav": "AURA_05_Influencia_Externa.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.72,
+   "text": "Eje 5. Influencia externa."
+  },
+  {
+   "start": 3.44,
+   "end": 8.58,
+   "text": "Hay una diferencia importante entre que un cliente recurra a nosotros para comprarnos"
+  },
+  {
+   "start": 8.58,
+   "end": 13.9,
+   "text": "y que recurra a nosotros porque confía en nuestra capacidad para resolver sus problemas."
+  },
+  {
+   "start": 14.72,
+   "end": 17.94,
+   "text": "Una de las principales misiones del área de experiencia de usuario"
+  },
+  {
+   "start": 17.94,
+   "end": 23.32,
+   "text": "es ser el puente para que nuestra empresa se convierta en un activo para sus clientes."
+  },
+  {
+   "start": 24.06,
+   "end": 29.84,
+   "text": "Mi intervención consiste en desarrollar esa capacidad de escucha, sensibilidad y anticipación,"
+  },
+  {
+   "start": 30.44,
+   "end": 36.72,
+   "text": "aprovechando la información y la tecnología para actuar proactivamente y responder de manera estructurada."
+  },
+  {
+   "start": 37.58,
+   "end": 41.82,
+   "text": "Conocer suficientemente al cliente nos permite generar nuevas propuestas."
+  },
+  {
+   "start": 42.5,
+   "end": 47.64,
+   "text": "Poder decirle, podemos programarnos para ti, podemos adecuarnos a tus necesidades"
+  },
+  {
+   "start": 47.64,
+   "end": 51.04,
+   "text": "e incluso diseñar algo específicamente para ti."
+  },
+  {
+   "start": 51.36,
+   "end": 57.92,
+   "text": "No buscamos sustituir al área de ventas, sino constituir un canal de interlocución confiable."
+  },
+  {
+   "start": 57.92,
+   "end": 63.12,
+   "text": "Porque cuando nuestra empresa se convierte en una capacidad valiosa para sus clientes,"
+  },
+  {
+   "start": 63.56,
+   "end": 66.28,
+   "text": "también desarrolla nuevas posibilidades de crecimiento."
+  }
+ ],
+ "paragraphs": [
+  "Eje 5. Influencia externa.",
+  "Hay una diferencia importante entre que un cliente recurra a nosotros para comprarnos y que recurra a nosotros porque confía en nuestra capacidad para resolver sus problemas.",
+  "Una de las principales misiones del área de experiencia de usuario es ser el puente para que nuestra empresa se convierta en un activo para sus clientes.",
+  "Mi intervención consiste en desarrollar esa capacidad de escucha, sensibilidad y anticipación, aprovechando la información y la tecnología para actuar proactivamente y responder de manera estructurada.",
+  "Conocer suficientemente al cliente nos permite generar nuevas propuestas. Poder decirle: podemos programarnos para ti, podemos adecuarnos a tus necesidades e incluso diseñar algo específicamente para ti.",
+  "No buscamos sustituir al área de ventas, sino constituir un canal de interlocución confiable.",
+  "Porque cuando nuestra empresa se convierte en una capacidad valiosa para sus clientes, también desarrolla nuevas posibilidades de crecimiento."
+ ]
+}

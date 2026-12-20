@@ -1,0 +1,86 @@
+{
+ "id": "00_intro",
+ "source_wav": "AURA_00_Introduccion.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.32,
+   "text": "¿Sabe usted cuánto dinero le está costando a su empresa una insuficiente atención a"
+  },
+  {
+   "start": 4.32,
+   "end": 4.66,
+   "text": "clientes?"
+  },
+  {
+   "start": 4.96,
+   "end": 8.92,
+   "text": "Y, por otro lado, ¿cuántas posibilidades de crecimiento está dejando de aprovechar?"
+  },
+  {
+   "start": 9.96,
+   "end": 15.58,
+   "text": "Cumplir una promesa es indispensable, pero el propósito superior es satisfacer la expectativa"
+  },
+  {
+   "start": 15.58,
+   "end": 16.4,
+   "text": "que le dio origen."
+  },
+  {
+   "start": 17.3,
+   "end": 21.5,
+   "text": "Aura es el proyecto de intervención empresarial que he desarrollado en Montecristo para"
+  },
+  {
+   "start": 21.5,
+   "end": 26.44,
+   "text": "constituir, profesionalizar y hacer evolucionar las áreas de atención a clientes y experiencia"
+  },
+  {
+   "start": 26.44,
+   "end": 26.96,
+   "text": "de usuario."
+  },
+  {
+   "start": 26.96,
+   "end": 32.92,
+   "text": "Trabajamos sobre seis ejes, competencias y formación, estructura, procesos y métodos,"
+  },
+  {
+   "start": 33.36,
+   "end": 38.72,
+   "text": "ingeniería y tecnología, influencia interna, influencia externa e inteligencia relacional."
+  },
+  {
+   "start": 39.62,
+   "end": 44.64,
+   "text": "Seis capacidades que, al madurar de manera articulada, permiten a la empresa conocer mejor a sus clientes,"
+  },
+  {
+   "start": 45.06,
+   "end": 48.74,
+   "text": "comprender sus necesidades y desarrollar nuevas posibilidades de servicio."
+  },
+  {
+   "start": 49.78,
+   "end": 53.66,
+   "text": "Porque una de las formas más inteligentes de hacer crecer nuestra empresa es aprender"
+  },
+  {
+   "start": 53.66,
+   "end": 56.04,
+   "text": "a convertirnos en un activo para nuestros clientes."
+  }
+ ],
+ "paragraphs": [
+  "¿Sabe usted cuánto dinero le está costando a su empresa una insuficiente atención a clientes? Y, por otro lado, ¿cuántas posibilidades de crecimiento está dejando de aprovechar?",
+  "Cumplir una promesa es indispensable, pero el propósito superior es satisfacer la expectativa que le dio origen.",
+  "AURA es el proyecto de intervención empresarial que he desarrollado en Montecristo para constituir, profesionalizar y hacer evolucionar las áreas de atención a clientes y experiencia de usuario.",
+  "Trabajamos sobre seis ejes: competencias y formación, estructura, procesos y métodos, ingeniería y tecnología, influencia interna, influencia externa e inteligencia relacional.",
+  "Seis capacidades que, al madurar de manera articulada, permiten a la empresa conocer mejor a sus clientes, comprender sus necesidades y desarrollar nuevas posibilidades de servicio.",
+  "Porque una de las formas más inteligentes de hacer crecer nuestra empresa es aprender a convertirnos en un activo para nuestros clientes."
+ ]
+}

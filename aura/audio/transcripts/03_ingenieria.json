@@ -1,0 +1,62 @@
+{
+ "id": "03_ingenieria",
+ "source_wav": "AURA_03_Ingenieria_y_Tecnologia.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.98,
+   "text": "Eje 3. Ingeniería y tecnología."
+  },
+  {
+   "start": 3.54,
+   "end": 14.08,
+   "text": "La inteligencia artificial y los nuevos canales de comunicación han transformado la capacidad que puede desarrollar un área de atención a clientes y experiencia de usuario."
+  },
+  {
+   "start": 14.78,
+   "end": 16.5,
+   "text": "Y aquí mi criterio es muy claro."
+  },
+  {
+   "start": 17.22,
+   "end": 26.28,
+   "text": "La tecnología está para que aquello que por vocación hacemos al servicio del cliente lo hagamos mejor, más rápido y con mayor capacidad de respuesta."
+  },
+  {
+   "start": 26.28,
+   "end": 38.38,
+   "text": "Mi intervención consiste en desarrollar sistemas capaces de integrar el historial de la relación con cada cliente, la inteligencia de fuentes externas y la información de las demás áreas de la empresa."
+  },
+  {
+   "start": 39.22,
+   "end": 46.76,
+   "text": "Sistemas que sepan cuándo actuar con autonomía, cuándo requieren supervisión y cuándo es necesario dar la cara humana."
+  },
+  {
+   "start": 46.76,
+   "end": 51.0,
+   "text": "No se trata solamente de disponer de grandes volúmenes de información."
+  },
+  {
+   "start": 51.66,
+   "end": 57.82,
+   "text": "Necesitamos que sea veraz, coherente, oportuna y sobre todo que promueva actos de respuesta."
+  },
+  {
+   "start": 58.68,
+   "end": 65.02,
+   "text": "Así, la evolución tecnológica se convierte en una capacidad de servicio y en una oportunidad de crecimiento empresarial."
+  }
+ ],
+ "paragraphs": [
+  "Eje 3. Ingeniería y tecnología.",
+  "La inteligencia artificial y los nuevos canales de comunicación han transformado la capacidad que puede desarrollar un área de atención a clientes y experiencia de usuario.",
+  "Y aquí mi criterio es muy claro. La tecnología está para que aquello que por vocación hacemos al servicio del cliente lo hagamos mejor, más rápido y con mayor capacidad de respuesta.",
+  "Mi intervención consiste en desarrollar sistemas capaces de integrar el historial de la relación con cada cliente, la inteligencia de fuentes externas y la información de las demás áreas de la empresa.",
+  "Sistemas que sepan cuándo actuar con autonomía, cuándo requieren supervisión y cuándo es necesario dar la cara humana.",
+  "No se trata solamente de disponer de grandes volúmenes de información. Necesitamos que sea veraz, coherente, oportuna y, sobre todo, que promueva actos de respuesta.",
+  "Así, la evolución tecnológica se convierte en una capacidad de servicio y en una oportunidad de crecimiento empresarial."
+ ]
+}

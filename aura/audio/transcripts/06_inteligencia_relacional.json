@@ -1,0 +1,71 @@
+{
+ "id": "06_inteligencia_relacional",
+ "source_wav": "AURA_06_Inteligencia_Relacional.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 7.18,
+   "text": "Eje 6. Inteligencia relacional. ¿Qué tanto conoce una empresa a sus clientes? Y sobre todo, ¿qué es"
+  },
+  {
+   "start": 7.18,
+   "end": 12.1,
+   "text": "capaz de hacer con ese conocimiento? La inteligencia relacional implica construir un"
+  },
+  {
+   "start": 12.1,
+   "end": 17.54,
+   "text": "historial veraz, investigar, monitorear y correlacionar variables e indicadores que"
+  },
+  {
+   "start": 17.54,
+   "end": 22.44,
+   "text": "nos permitan contextualizar lo que está aconteciendo en cada relación. Pero necesitamos"
+  },
+  {
+   "start": 22.44,
+   "end": 28.08,
+   "text": "desarrollar una pericia muy particular. Una cosa es lo que el cliente solicita, otra lo que cree"
+  },
+  {
+   "start": 28.08,
+   "end": 35.1,
+   "text": "estar solicitando, otra lo que cree necesitar y otra lo que realmente necesita. Mi intervención"
+  },
+  {
+   "start": 35.1,
+   "end": 39.86,
+   "text": "consiste en desarrollar esa capacidad de discernimiento, jerarquización de información y"
+  },
+  {
+   "start": 39.86,
+   "end": 45.76,
+   "text": "respuesta, procurando un aprendizaje continuo y recíproco entre las personas, los sistemas y"
+  },
+  {
+   "start": 45.76,
+   "end": 51.3,
+   "text": "las demás áreas de la empresa. Porque no se trata de que un sistema sepa, se trata de que la empresa"
+  },
+  {
+   "start": 51.3,
+   "end": 56.74,
+   "text": "sepa. Buscamos que el área de experiencia de usuario se convierta en los ojos y oídos de la empresa hacia"
+  },
+  {
+   "start": 56.74,
+   "end": 59.56,
+   "text": "afuera y en su sistema nervioso hacia adentro."
+  }
+ ],
+ "paragraphs": [
+  "Eje 6. Inteligencia relacional.",
+  "¿Qué tanto conoce una empresa a sus clientes? Y sobre todo, ¿qué es capaz de hacer con ese conocimiento?",
+  "La inteligencia relacional implica construir un historial veraz, investigar, monitorear y correlacionar variables e indicadores que nos permitan contextualizar lo que está aconteciendo en cada relación.",
+  "Pero necesitamos desarrollar una pericia muy particular. Una cosa es lo que el cliente solicita, otra lo que cree estar solicitando, otra lo que cree necesitar y otra lo que realmente necesita.",
+  "Mi intervención consiste en desarrollar esa capacidad de discernimiento, jerarquización de información y respuesta, procurando un aprendizaje continuo y recíproco entre las personas, los sistemas y las demás áreas de la empresa.",
+  "Porque no se trata de que un sistema sepa, se trata de que la empresa sepa. Buscamos que el área de experiencia de usuario se convierta en los ojos y oídos de la empresa hacia afuera y en su sistema nervioso hacia adentro."
+ ]
+}

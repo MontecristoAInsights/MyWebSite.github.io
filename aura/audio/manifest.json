@@ -1,0 +1,190 @@
+{
+ "generated_for": "AURA_LOCAL",
+ "note": "Masters WAV intactos (copia byte a byte de los originales de Drive); derivados web AAC/Opus con pérdida; duraciones reales ffprobe",
+ "audio": [
+  {
+   "id": "00_intro",
+   "scene": "Introducción",
+   "source_name": "AURA_00_Introduccion.wav",
+   "drive_id": "1gPl964vyu3rprB2ZR3kAqEEYNPkuQbkR",
+   "master": {
+    "file": "audio/master/00_intro.wav",
+    "bytes": 2692844,
+    "sha256": "dad5fbf415bfa919d738c5919c6bcf9b41aa4f063eb1b9ad47750b908590e6de",
+    "duration_s": 56.1
+   },
+   "web_m4a": {
+    "file": "audio/web/00_intro.m4a",
+    "bytes": 719731,
+    "duration_s": 56.1
+   },
+   "web_ogg": {
+    "file": "audio/web/00_intro.ogg",
+    "bytes": 545238,
+    "duration_s": 56.11
+   },
+   "transcript_file": "audio/transcripts/00_intro.json"
+  },
+  {
+   "id": "01_competencias",
+   "scene": "Competencias y formación",
+   "source_name": "AURA_01_Competencias_y_Formacion.wav",
+   "drive_id": "1V-6rqhiOXHB_sKzRpOMqSQnerkeh1asj",
+   "master": {
+    "file": "audio/master/01_competencias.wav",
+    "bytes": 2837804,
+    "sha256": "58f2f1feeca885dfb63f34b296d5accf111b0f515b2c0737e5b9dfb06fe19382",
+    "duration_s": 59.12
+   },
+   "web_m4a": {
+    "file": "audio/web/01_competencias.m4a",
+    "bytes": 758710,
+    "duration_s": 59.12
+   },
+   "web_ogg": {
+    "file": "audio/web/01_competencias.ogg",
+    "bytes": 527942,
+    "duration_s": 59.13
+   },
+   "transcript_file": "audio/transcripts/01_competencias.json"
+  },
+  {
+   "id": "02_estructura",
+   "scene": "Estructura, procesos y métodos",
+   "source_name": "AURA_02_Estructura_Procesos_y_Metodos.wav",
+   "drive_id": "1vFjWFFmvmnehtuVUpnuhIieOPfQ_mxC1",
+   "master": {
+    "file": "audio/master/02_estructura.wav",
+    "bytes": 2910764,
+    "sha256": "7e0453f336f6526870f54632e408d975d1edcdd2bba9212d329edd641e0481f2",
+    "duration_s": 60.64
+   },
+   "web_m4a": {
+    "file": "audio/web/02_estructura.m4a",
+    "bytes": 781574,
+    "duration_s": 60.64
+   },
+   "web_ogg": {
+    "file": "audio/web/02_estructura.ogg",
+    "bytes": 618293,
+    "duration_s": 60.65
+   },
+   "transcript_file": "audio/transcripts/02_estructura.json"
+  },
+  {
+   "id": "03_ingenieria",
+   "scene": "Ingeniería y tecnología",
+   "source_name": "AURA_03_Ingenieria_y_Tecnologia.wav",
+   "drive_id": "1Qp8lLR73vQ-OYKsWO0EzjkKxPK9clj9y",
+   "master": {
+    "file": "audio/master/03_ingenieria.wav",
+    "bytes": 3134924,
+    "sha256": "99a5a7efe81b0a3ff2ee4b49d853133e111ed87d16e3f32f7000f77f4eb86868",
+    "duration_s": 65.31
+   },
+   "web_m4a": {
+    "file": "audio/web/03_ingenieria.m4a",
+    "bytes": 838054,
+    "duration_s": 65.31
+   },
+   "web_ogg": {
+    "file": "audio/web/03_ingenieria.ogg",
+    "bytes": 653322,
+    "duration_s": 65.32
+   },
+   "transcript_file": "audio/transcripts/03_ingenieria.json"
+  },
+  {
+   "id": "04_influencia_interna",
+   "scene": "Influencia interna",
+   "source_name": "AURA_04_Influencia_Interna.wav",
+   "drive_id": "1D9VfP0hMnOvg-47VeHHuGf7nej5TvfFA",
+   "master": {
+    "file": "audio/master/04_influencia_interna.wav",
+    "bytes": 3146924,
+    "sha256": "92a1e05bf3cd9ae4cd7404b705c1483a9a703284f152efad1eda5e6668072f6a",
+    "duration_s": 65.56
+   },
+   "web_m4a": {
+    "file": "audio/web/04_influencia_interna.m4a",
+    "bytes": 845250,
+    "duration_s": 65.56
+   },
+   "web_ogg": {
+    "file": "audio/web/04_influencia_interna.ogg",
+    "bytes": 684789,
+    "duration_s": 65.57
+   },
+   "transcript_file": "audio/transcripts/04_influencia_interna.json"
+  },
+  {
+   "id": "05_influencia_externa",
+   "scene": "Influencia externa",
+   "source_name": "AURA_05_Influencia_Externa.wav",
+   "drive_id": "1ek864klqtDeQlgCRHMMYs5nDJp_hH3Kt",
+   "master": {
+    "file": "audio/master/05_influencia_externa.wav",
+    "bytes": 3185804,
+    "sha256": "5371215872f11d6415b79f4abdee4a92af4ed5bde8c52ef94061b993fcaf324c",
+    "duration_s": 66.37
+   },
+   "web_m4a": {
+    "file": "audio/web/05_influencia_externa.m4a",
+    "bytes": 851800,
+    "duration_s": 66.37
+   },
+   "web_ogg": {
+    "file": "audio/web/05_influencia_externa.ogg",
+    "bytes": 654569,
+    "duration_s": 66.38
+   },
+   "transcript_file": "audio/transcripts/05_influencia_externa.json"
+  },
+  {
+   "id": "06_inteligencia_relacional",
+   "scene": "Inteligencia relacional",
+   "source_name": "AURA_06_Inteligencia_Relacional.wav",
+   "drive_id": "1nQkhCm_qOZBhDVVlZ85mdYMjwpOPqc8p",
+   "master": {
+    "file": "audio/master/06_inteligencia_relacional.wav",
+    "bytes": 2877164,
+    "sha256": "6ab39bb62b34ad333d4fb625235dab93871893e6c034827d6f1bd73600f73979",
+    "duration_s": 59.94
+   },
+   "web_m4a": {
+    "file": "audio/web/06_inteligencia_relacional.m4a",
+    "bytes": 768514,
+    "duration_s": 59.94
+   },
+   "web_ogg": {
+    "file": "audio/web/06_inteligencia_relacional.ogg",
+    "bytes": 598758,
+    "duration_s": 59.95
+   },
+   "transcript_file": "audio/transcripts/06_inteligencia_relacional.json"
+  },
+  {
+   "id": "07_conclusion",
+   "scene": "Conclusión",
+   "source_name": "AURA_07_Conclusion.wav",
+   "drive_id": "1cbvIHRPJekQRgXl9U84lek6x7W10DRj3",
+   "master": {
+    "file": "audio/master/07_conclusion.wav",
+    "bytes": 2578604,
+    "sha256": "a7a3ee807c9602a777c2e20f9c6cd9dae64a88e49fa9d03cf01a1429806da327",
+    "duration_s": 53.72
+   },
+   "web_m4a": {
+    "file": "audio/web/07_conclusion.m4a",
+    "bytes": 683200,
+    "duration_s": 53.72
+   },
+   "web_ogg": {
+    "file": "audio/web/07_conclusion.ogg",
+    "bytes": 512337,
+    "duration_s": 53.73
+   },
+   "transcript_file": "audio/transcripts/07_conclusion.json"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "02_estructura",
+ "source_wav": "AURA_02_Estructura_Procesos_y_Metodos.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.44,
+   "text": "Eje 2. Estructura, procesos y métodos."
+  },
+  {
+   "start": 4.44,
+   "end": 11.62,
+   "text": "Para que la atención a clientes contribuya al crecimiento de una empresa, no puede depender exclusivamente de la buena disposición de las personas que atienden."
+  },
+  {
+   "start": 12.16,
+   "end": 17.42,
+   "text": "Necesita constituirse como un área formal, con autoridad, procesos y métodos propios."
+  },
+  {
+   "start": 18.42,
+   "end": 22.58,
+   "text": "Y hay algo que considero fundamental, su independencia de criterio."
+  },
+  {
+   "start": 22.58,
+   "end": 30.5,
+   "text": "Yo no la colocaría bajo la autoridad de ventas, porque necesita evaluar el cumplimiento de la promesa al cliente sin conflictos de interés."
+  },
+  {
+   "start": 31.58,
+   "end": 42.44,
+   "text": "Mi intervención consiste en formalizar esta estructura, desarrollar sus procesos, capacitar a sus integrantes y establecer mecanismos de gestión con las demás áreas de la empresa, sin invadir sus competencias."
+  },
+  {
+   "start": 43.66,
+   "end": 50.32,
+   "text": "Tanto su manual como sus indicadores deben estar vivos, apoyados por la tecnología y sujetos a una mejora continua."
+  },
+  {
+   "start": 50.32,
+   "end": 55.4,
+   "text": "Porque no se trata solamente de implementar un área de experiencia de usuario."
+  },
+  {
+   "start": 56.14,
+   "end": 60.62,
+   "text": "Se trata de conseguir que funcione, madure y sea capaz de sostenerse."
+  }
+ ],
+ "paragraphs": [
+  "Eje 2. Estructura, procesos y métodos.",
+  "Para que la atención a clientes contribuya al crecimiento de una empresa, no puede depender exclusivamente de la buena disposición de las personas que atienden.",
+  "Necesita constituirse como un área formal, con autoridad, procesos y métodos propios.",
+  "Y hay algo que considero fundamental: su independencia de criterio.",
+  "Yo no la colocaría bajo la autoridad de Ventas, porque necesita evaluar el cumplimiento de la promesa al cliente sin conflictos de interés.",
+  "Mi intervención consiste en formalizar esta estructura, desarrollar sus procesos, capacitar a sus integrantes y establecer mecanismos de gestión con las demás áreas de la empresa, sin invadir sus competencias.",
+  "Tanto su manual como sus indicadores deben estar vivos, apoyados por la tecnología y sujetos a una mejora continua.",
+  "Porque no se trata solamente de implementar un área de experiencia de usuario. Se trata de conseguir que funcione, madure y sea capaz de sostenerse."
+ ]
+}

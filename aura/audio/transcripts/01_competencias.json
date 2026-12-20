@@ -1,0 +1,56 @@
+{
+ "id": "01_competencias",
+ "source_wav": "AURA_01_Competencias_y_Formacion.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.8,
+   "text": "La primera línea de atención a clientes tiene una enorme influencia en las posibilidades de crecimiento de una empresa."
+  },
+  {
+   "start": 7.86,
+   "end": 14.06,
+   "text": "Pero, ¿qué capacidades estamos desarrollando en las personas a quienes les confiamos esa responsabilidad?"
+  },
+  {
+   "start": 15.16,
+   "end": 20.82,
+   "text": "Quien se hace cargo de la experiencia de usuario debe saber distinguir el servicio que la empresa puede prestar,"
+  },
+  {
+   "start": 21.56,
+   "end": 25.64,
+   "text": "las expectativas del cliente y la correlación que existe entre ambos."
+  },
+  {
+   "start": 25.64,
+   "end": 35.84,
+   "text": "No cualquier persona tiene el perfil. Se requiere vocación de servicio, capacidad de comunicación, empatía, prontitud y rigor."
+  },
+  {
+   "start": 36.8,
+   "end": 47.74,
+   "text": "Mi intervención consiste en profesionalizar esta área, desarrollar sus habilidades de gestión, manejo de información, medición, tecnología y toma de decisiones,"
+  },
+  {
+   "start": 48.18,
+   "end": 50.82,
+   "text": "hasta que sean capaces de ejercerlas con destreza."
+  },
+  {
+   "start": 50.82,
+   "end": 58.92,
+   "text": "Porque saber convertirnos en un activo para nuestros clientes es, también, una forma de hacer crecer nuestra propia empresa."
+  }
+ ],
+ "paragraphs": [
+  "La primera línea de atención a clientes tiene una enorme influencia en las posibilidades de crecimiento de una empresa.",
+  "Pero, ¿qué capacidades estamos desarrollando en las personas a quienes les confiamos esa responsabilidad?",
+  "Quien se hace cargo de la experiencia de usuario debe saber distinguir el servicio que la empresa puede prestar, las expectativas del cliente y la correlación que existe entre ambos.",
+  "No cualquier persona tiene el perfil. Se requiere vocación de servicio, capacidad de comunicación, empatía, prontitud y rigor.",
+  "Mi intervención consiste en profesionalizar esta área, desarrollar sus habilidades de gestión, manejo de información, medición, tecnología y toma de decisiones, hasta que sean capaces de ejercerlas con destreza.",
+  "Porque saber convertirnos en un activo para nuestros clientes es, también, una forma de hacer crecer nuestra propia empresa."
+ ]
+}

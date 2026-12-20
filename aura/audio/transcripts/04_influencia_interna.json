@@ -1,0 +1,68 @@
+{
+ "id": "04_influencia_interna",
+ "source_wav": "AURA_04_Influencia_Interna.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.44,
+   "text": "Eje 4. Influencia interna."
+  },
+  {
+   "start": 3.38,
+   "end": 9.68,
+   "text": "Un área de atención a clientes y experiencia de usuario necesita adquirir un lugar importante dentro de la empresa."
+  },
+  {
+   "start": 9.68,
+   "end": 18.38,
+   "text": "Y ese lugar se construye mediante la comunicación, la negociación, el cabildeo y la capacidad de aportar valor a las demás áreas."
+  },
+  {
+   "start": 18.96,
+   "end": 22.84,
+   "text": "No podemos prometer al cliente algo que nuestra empresa no sea capaz de cumplir."
+  },
+  {
+   "start": 23.42,
+   "end": 29.86,
+   "text": "Por eso, esta área necesita conocer suficientemente las competencias y capacidades de los demás departamentos."
+  },
+  {
+   "start": 30.38,
+   "end": 32.14,
+   "text": "Sin invadir sus responsabilidades."
+  },
+  {
+   "start": 32.46,
+   "end": 38.14,
+   "text": "Mi intervención consiste en desarrollar esa capacidad de gestión, de colaboración y de influencia."
+  },
+  {
+   "start": 39.06,
+   "end": 47.22,
+   "text": "Que el área sepa formalizar sus necesidades, construir acuerdos y correlacionar sus propios indicadores con los indicadores de la empresa."
+  },
+  {
+   "start": 48.28,
+   "end": 54.28,
+   "text": "Lo que buscamos es alcanzar una madurez institucional comparable a la de un área de calidad consolidada."
+  },
+  {
+   "start": 54.28,
+   "end": 65.26,
+   "text": "Una función cuyo criterio sea reconocido y cuya información contribuye a mejorar las decisiones, ampliar nuestra capacidad de servicio y potenciar el crecimiento de la empresa."
+  }
+ ],
+ "paragraphs": [
+  "Eje 4. Influencia interna.",
+  "Un área de atención a clientes y experiencia de usuario necesita adquirir un lugar importante dentro de la empresa.",
+  "Y ese lugar se construye mediante la comunicación, la negociación, el cabildeo y la capacidad de aportar valor a las demás áreas.",
+  "No podemos prometer al cliente algo que nuestra empresa no sea capaz de cumplir.",
+  "Por eso, esta área necesita conocer suficientemente las competencias y capacidades de los demás departamentos, sin invadir sus responsabilidades.",
+  "Mi intervención consiste en desarrollar esa capacidad de gestión, de colaboración y de influencia.",
+  "Que el área sepa formalizar sus necesidades, construir acuerdos y correlacionar sus propios indicadores con los indicadores de la empresa.",
+  "Lo que buscamos es alcanzar una madurez institucional comparable a la de un área de calidad consolidada: una función cuyo criterio sea reconocido y cuya información contribuya a mejorar las decisiones, ampliar nuestra capacidad de servicio y potenciar el crecimiento de la empresa."
+ ]
+}

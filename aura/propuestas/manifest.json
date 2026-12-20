@@ -1,0 +1,52 @@
+{
+ "propuestas": [
+  {
+   "tipo": "ejecutiva",
+   "formato": "pantalla",
+   "archivo": "propuestas/ejecutiva/pantalla.pdf",
+   "original": "AURA_Propuesta_Ejecutiva_Horizontal_16x9.pdf",
+   "bytes": 507773,
+   "sha256": "210b0e2d63550e1e6298947b90353930d72dee1e14d3389acf9e3940b67515a1"
+  },
+  {
+   "tipo": "ejecutiva",
+   "formato": "movil",
+   "archivo": "propuestas/ejecutiva/movil.pdf",
+   "original": "AURA_Propuesta_Ejecutiva_Movil_9x16.pdf",
+   "bytes": 507588,
+   "sha256": "d47ff05a77f4b6836e86095f608d995da935c3711bd24ccae8155681c93b281b"
+  },
+  {
+   "tipo": "operativa",
+   "formato": "pantalla",
+   "archivo": "propuestas/operativa/pantalla.pdf",
+   "original": "AURA_Propuesta_Operativa_Horizontal_16x9.pdf",
+   "bytes": 488207,
+   "sha256": "52cc440481b589734b138005dd1205dbee56e2f439f37c3ad2b6536c48b53ea7"
+  },
+  {
+   "tipo": "operativa",
+   "formato": "movil",
+   "archivo": "propuestas/operativa/movil.pdf",
+   "original": "AURA_Propuesta_Operativa_Movil_9x16.pdf",
+   "bytes": 488013,
+   "sha256": "a4c65164f8aaf73731451cb47a056d030d8ca7c0a0eed3c2de13479ed24497ce"
+  },
+  {
+   "tipo": "tecnico-economica",
+   "formato": "pantalla",
+   "archivo": "propuestas/tecnico-economica/pantalla.pdf",
+   "original": "AURA_Propuesta_Economica_Horizontal_16x9.pdf",
+   "bytes": 488000,
+   "sha256": "597c15c0ccf69a6634fddf1fcc567b63e77322f2d3b2ae80ac0678eb4d8fa875"
+  },
+  {
+   "tipo": "tecnico-economica",
+   "formato": "movil",
+   "archivo": "propuestas/tecnico-economica/movil.pdf",
+   "original": "AURA_Propuesta_Economica_Movil_9x16.pdf",
+   "bytes": 487786,
+   "sha256": "b482366bfaf65a7c98daa2a248380c15dcd2bf40e792a299031e14057cd30976"
+  }
+ ]
+}

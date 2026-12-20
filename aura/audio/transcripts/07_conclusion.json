@@ -1,0 +1,50 @@
+{
+ "id": "07_conclusion",
+ "source_wav": "AURA_07_Conclusion.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.46,
+   "text": "Mi intención con Aura no es solamente constituir un área de atención a clientes."
+  },
+  {
+   "start": 5.06,
+   "end": 13.08,
+   "text": "Es desarrollar en la empresa una capacidad de inteligencia, servicio e influencia que contribuya a su crecimiento y permanencia."
+  },
+  {
+   "start": 14.12,
+   "end": 18.84,
+   "text": "Para ello, le propongo comenzar con una jornada gratuita de trabajo en su propia empresa,"
+  },
+  {
+   "start": 18.84,
+   "end": 27.0,
+   "text": "que nos permita identificar sus capacidades actuales y diagnosticar las consecuencias económicas de una insuficiente atención a clientes."
+  },
+  {
+   "start": 27.0,
+   "end": 36.26,
+   "text": "A partir de ese diagnóstico, podemos diseñar un primer proyecto de intervención de tres meses, con un alcance específico y resultados verificables."
+  },
+  {
+   "start": 37.26,
+   "end": 45.6,
+   "text": "Y, si decidimos continuar, desarrollar progresivamente la madurez de los seis ejes hasta conseguir que esta capacidad se sostenga por sí misma."
+  },
+  {
+   "start": 46.54,
+   "end": 53.48,
+   "text": "Porque el verdadero valor de Aura no está en nuestra permanencia como consultores, sino en la capacidad que permanezca en su empresa."
+  }
+ ],
+ "paragraphs": [
+  "Mi intención con AURA no es solamente constituir un área de atención a clientes. Es desarrollar en la empresa una capacidad de inteligencia, servicio e influencia que contribuya a su crecimiento y permanencia.",
+  "Para ello, le propongo comenzar con una jornada gratuita de trabajo en su propia empresa, que nos permita identificar sus capacidades actuales y diagnosticar las consecuencias económicas de una insuficiente atención a clientes.",
+  "A partir de ese diagnóstico, podemos diseñar un primer proyecto de intervención de tres meses, con un alcance específico y resultados verificables.",
+  "Y, si decidimos continuar, desarrollar progresivamente la madurez de los seis ejes hasta conseguir que esta capacidad se sostenga por sí misma.",
+  "Porque el verdadero valor de AURA no está en nuestra permanencia como consultores, sino en la capacidad que permanezca en su empresa."
+ ]
+}
