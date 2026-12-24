@@ -1,0 +1,56 @@
+{
+ "id": "02_observacion",
+ "source_wav": "MIND_02_Eje_Observacion_y_Captura_de_Informacion.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.22,
+   "text": "Eje 2. Observación y captura de información."
+  },
+  {
+   "start": 4.02,
+   "end": 11.96,
+   "text": "Una empresa puede tener cámaras, computadoras y hasta sensores y aún así no estar observando lo que realmente necesita saber."
+  },
+  {
+   "start": 12.34,
+   "end": 20.22,
+   "text": "No es lo mismo vigilar un almacén que tener la capacidad de conocer en el momento qué entra, qué sale y cuánto existe."
+  },
+  {
+   "start": 20.98,
+   "end": 27.96,
+   "text": "Podemos observar mediante una cámara, un sensor de peso, la señal de una máquina o los datos que ya registra un sistema."
+  },
+  {
+   "start": 27.96,
+   "end": 37.04,
+   "text": "Lo que buscamos es aprovechar al máximo esa capacidad de observación, ampliarla donde sea necesario y comprobar que la información corresponde con la realidad."
+  },
+  {
+   "start": 37.72,
+   "end": 42.08,
+   "text": "Para ello, es muy importante la participación de las personas que conocen el proceso."
+  },
+  {
+   "start": 42.84,
+   "end": 50.26,
+   "text": "En MIND no solamente determinamos qué podemos medir, sino con qué, cómo, cuándo y con qué veracidad."
+  },
+  {
+   "start": 50.8,
+   "end": 55.6,
+   "text": "Porque la potencia de la supervisión empieza por nuestra capacidad de observar la realidad de la empresa."
+  }
+ ],
+ "paragraphs": [
+  "Eje 2. Observación y captura de información.",
+  "Una empresa puede tener cámaras, computadoras y hasta sensores y aun así no estar observando lo que realmente necesita saber.",
+  "No es lo mismo vigilar un almacén que tener la capacidad de conocer, en el momento, qué entra, qué sale y cuánto existe.",
+  "Podemos observar mediante una cámara, un sensor de peso, la señal de una máquina o los datos que ya registra un sistema.",
+  "Lo que buscamos es aprovechar al máximo esa capacidad de observación, ampliarla donde sea necesario y comprobar que la información corresponde con la realidad. Para ello es muy importante la participación de las personas que conocen el proceso.",
+  "En MIND no solamente determinamos qué podemos medir, sino con qué, cómo, cuándo y con qué veracidad. Porque la potencia de la supervisión empieza por nuestra capacidad de observar la realidad de la empresa."
+ ]
+}

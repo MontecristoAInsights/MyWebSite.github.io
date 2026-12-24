@@ -1,0 +1,91 @@
+{
+ "id": "03_sistematizacion",
+ "source_wav": "MIND_03_Eje_Sistematizacion_e_Integracion_Tecnologica.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.74,
+   "text": "Eje 3. Sistematización e integración tecnológica."
+  },
+  {
+   "start": 4.52,
+   "end": 9.9,
+   "text": "Una empresa puede tener un sistema para ventas, otro para almacén y otro para administración."
+  },
+  {
+   "start": 10.42,
+   "end": 14.96,
+   "text": "Pero si necesita volver a capturar la información cada vez que pasa de un área a otra,"
+  },
+  {
+   "start": 14.96,
+   "end": 17.84,
+   "text": "sus sistemas siguen trabajando de manera aislada."
+  },
+  {
+   "start": 18.8,
+   "end": 21.22,
+   "text": "En MIND buscamos quitar ese aislamiento."
+  },
+  {
+   "start": 21.78,
+   "end": 23.32,
+   "text": "Y aquí hay una distinción importante."
+  },
+  {
+   "start": 24.02,
+   "end": 27.04,
+   "text": "Relacionar los sistemas significa que se comuniquen."
+  },
+  {
+   "start": 28.04,
+   "end": 33.7,
+   "text": "Correlacionarlos significa que la información de unos permita medir y contrastar la de los otros."
+  },
+  {
+   "start": 34.52,
+   "end": 38.82,
+   "text": "Cuando ventas, registra un pedido, por ejemplo, almacén debe poder conocerlo."
+  },
+  {
+   "start": 39.28,
+   "end": 41.08,
+   "text": "Operaciones, saber lo que requiere."
+  },
+  {
+   "start": 41.08,
+   "end": 44.24,
+   "text": "Y administración, recibir la información que le corresponde."
+  },
+  {
+   "start": 44.96,
+   "end": 49.46,
+   "text": "No necesariamente necesitamos un gran sistema que sustituya a todos los anteriores."
+  },
+  {
+   "start": 50.04,
+   "end": 55.76,
+   "text": "Podemos integrar desde un Excel hasta la maquinaria que ya genera información y complementar lo que haga falta."
+  },
+  {
+   "start": 55.76,
+   "end": 57.94,
+   "text": "Eso es sistematizar."
+  },
+  {
+   "start": 58.46,
+   "end": 64.16,
+   "text": "Conseguir que tecnologías distintas trabajen de manera articulada en favor del ciclo económico de la empresa."
+  }
+ ],
+ "paragraphs": [
+  "Eje 3. Sistematización e integración tecnológica.",
+  "Una empresa puede tener un sistema para ventas, otro para almacén y otro para administración. Pero si necesita volver a capturar la información cada vez que pasa de un área a otra, sus sistemas siguen trabajando de manera aislada.",
+  "En MIND buscamos quitar ese aislamiento. Y aquí hay una distinción importante: relacionar los sistemas significa que se comuniquen; correlacionarlos significa que la información de unos permita medir y contrastar la de los otros.",
+  "Cuando ventas registra un pedido, por ejemplo, almacén debe poder conocerlo, operaciones saber lo que requiere y administración recibir la información que le corresponde.",
+  "No necesariamente necesitamos un gran sistema que sustituya a todos los anteriores. Podemos integrar desde un Excel hasta la maquinaria que ya genera información y complementar lo que haga falta.",
+  "Eso es sistematizar: conseguir que tecnologías distintas trabajen de manera articulada en favor del ciclo económico de la empresa."
+ ]
+}

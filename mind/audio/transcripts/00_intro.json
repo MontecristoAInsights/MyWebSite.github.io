@@ -1,0 +1,85 @@
+{
+ "id": "00_intro",
+ "source_wav": "MIND_00_Introduccion.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.78,
+   "text": "No necesitamos necesariamente cambiar la maquinaria de una empresa."
+  },
+  {
+   "start": 4.4,
+   "end": 9.42,
+   "text": "Podemos cambiar la capacidad de comprender y supervisar lo que sucede alrededor de ella."
+  },
+  {
+   "start": 10.04,
+   "end": 11.78,
+   "text": "Y partimos de algo muy sencillo."
+  },
+  {
+   "start": 12.18,
+   "end": 14.38,
+   "text": "En su empresa ya existe tecnología."
+  },
+  {
+   "start": 14.96,
+   "end": 16.58,
+   "text": "Un Excel es tecnología."
+  },
+  {
+   "start": 17.2,
+   "end": 22.6,
+   "text": "Sus sistemas administrativos, sus cámaras y los equipos que generan información también lo son."
+  },
+  {
+   "start": 22.6,
+   "end": 30.28,
+   "text": "En MIND llamamos línea tecnológica a una composición de sistemas que se articulan para observar la realidad,"
+  },
+  {
+   "start": 30.88,
+   "end": 35.26,
+   "text": "hacer fluir la información y fortalecer la supervisión de un proceso de la empresa."
+  },
+  {
+   "start": 35.92,
+   "end": 39.16,
+   "text": "No hablamos necesariamente de crear un gran sistema nuevo,"
+  },
+  {
+   "start": 39.58,
+   "end": 44.46,
+   "text": "sino de aprovechar lo que ya existe y complementarlo con aquello que realmente haga falta."
+  },
+  {
+   "start": 45.3,
+   "end": 51.8,
+   "text": "Cada línea tecnológica es un proyecto en el que evolucionan juntos la persona, el proceso y la tecnología."
+  },
+  {
+   "start": 52.6,
+   "end": 56.6,
+   "text": "Porque así como una empresa profesionaliza progresivamente a sus personas,"
+  },
+  {
+   "start": 57.08,
+   "end": 59.82,
+   "text": "puede tecnologizar progresivamente sus áreas."
+  },
+  {
+   "start": 60.52,
+   "end": 61.76,
+   "text": "Esa es la esencia de MIND."
+  }
+ ],
+ "paragraphs": [
+  "No necesitamos necesariamente cambiar la maquinaria de una empresa: podemos cambiar la capacidad de comprender y supervisar lo que sucede alrededor de ella.",
+  "Y partimos de algo muy sencillo: en su empresa ya existe tecnología. Un Excel es tecnología; sus sistemas administrativos, sus cámaras y los equipos que generan información también lo son.",
+  "En MIND llamamos línea tecnológica a una composición de sistemas que se articulan para observar la realidad, hacer fluir la información y fortalecer la supervisión de un proceso de la empresa.",
+  "No hablamos necesariamente de crear un gran sistema nuevo, sino de aprovechar lo que ya existe y complementarlo con aquello que realmente haga falta.",
+  "Cada línea tecnológica es un proyecto en el que evolucionan juntos la persona, el proceso y la tecnología. Porque así como una empresa profesionaliza progresivamente a sus personas, puede tecnologizar progresivamente sus áreas. Esa es la esencia de MIND."
+ ]
+}

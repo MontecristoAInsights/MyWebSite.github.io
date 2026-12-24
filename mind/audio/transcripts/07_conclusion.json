@@ -1,0 +1,66 @@
+{
+ "id": "07_conclusion",
+ "source_wav": "MIND_07_Conclusion.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.12,
+   "text": "A final de cuentas, lo que buscamos con MIND es productividad."
+  },
+  {
+   "start": 5.08,
+   "end": 12.06,
+   "text": "En toda empresa hay costos que pasan inadvertidos, tiempos que pueden optimizarse y capacidades que no se aprovechan del todo."
+  },
+  {
+   "start": 13.02,
+   "end": 15.82,
+   "text": "Descubrirlos exige una supervisión inteligente."
+  },
+  {
+   "start": 16.42,
+   "end": 23.04,
+   "text": "Queremos que esa capacidad permanezca en la empresa, que sus líneas tecnológicas se comuniquen y se correlacionen,"
+  },
+  {
+   "start": 23.04,
+   "end": 30.34,
+   "text": "que la información sea veraz y oportuna, y que los responsables sean capaces de convertirla en mejores decisiones."
+  },
+  {
+   "start": 31.14,
+   "end": 34.42,
+   "text": "En Montecristo comenzamos con una jornada gratuita de diagnóstico."
+  },
+  {
+   "start": 35.04,
+   "end": 39.5,
+   "text": "Si encontramos una oportunidad viable, definimos con usted un proyecto de tres meses."
+  },
+  {
+   "start": 40.24,
+   "end": 46.0,
+   "text": "A partir de sus resultados, podemos seguir articulando líneas tecnológicas y acompañar su evolución."
+  },
+  {
+   "start": 46.66,
+   "end": 50.84,
+   "text": "Porque el valor de MIND no se mide en la cantidad de tecnología que instalamos,"
+  },
+  {
+   "start": 50.84,
+   "end": 57.92,
+   "text": "sino en la capacidad que vamos dejando en la empresa para comprenderse, supervisarse y ser cada vez más productiva."
+  }
+ ],
+ "paragraphs": [
+  "A final de cuentas, lo que buscamos con MIND es productividad.",
+  "En toda empresa hay costos que pasan inadvertidos, tiempos que pueden optimizarse y capacidades que no se aprovechan del todo. Descubrirlos exige una supervisión inteligente.",
+  "Queremos que esa capacidad permanezca en la empresa: que sus líneas tecnológicas se comuniquen y se correlacionen, que la información sea veraz y oportuna, y que los responsables sean capaces de convertirla en mejores decisiones.",
+  "En Montecristo comenzamos con una jornada gratuita de diagnóstico. Si encontramos una oportunidad viable, definimos con usted un proyecto de tres meses.",
+  "A partir de sus resultados, podemos seguir articulando líneas tecnológicas y acompañar su evolución.",
+  "Porque el valor de MIND no se mide en la cantidad de tecnología que instalamos, sino en la capacidad que vamos dejando en la empresa para comprenderse, supervisarse y ser cada vez más productiva."
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "06_vigencia",
+ "source_wav": "MIND_06_Eje_Vigencia_y_Evolucion_Tecnologica.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.48,
+   "text": "Eje 6. Vigencia y evolución tecnológica."
+  },
+  {
+   "start": 4.26,
+   "end": 10.12,
+   "text": "Una línea tecnológica puede seguir funcionando y, sin embargo, haber dejado de ser útil para la empresa."
+  },
+  {
+   "start": 11.18,
+   "end": 14.3,
+   "text": "Por eso, en MIND, distinguimos tres tipos de vigencia."
+  },
+  {
+   "start": 14.3,
+   "end": 22.62,
+   "text": "La de los dispositivos físicos, la de las tecnologías utilizadas y la de la propia línea frente a las necesidades cambiantes de la empresa."
+  },
+  {
+   "start": 23.72,
+   "end": 26.14,
+   "text": "Soporte técnico significa funcionamiento."
+  },
+  {
+   "start": 26.14,
+   "end": 30.94,
+   "text": "Soporte técnico evolutivo significa funcionamiento actualizado."
+  },
+  {
+   "start": 31.94,
+   "end": 36.54,
+   "text": "Buscamos que una línea tecnológica sea capaz de advertir cuándo está perdiendo precisión."
+  },
+  {
+   "start": 36.54,
+   "end": 43.1,
+   "text": "Y mantenemos un diálogo constante con los responsables de los procesos para comprender cómo evoluciona la empresa."
+  },
+  {
+   "start": 43.96,
+   "end": 51.04,
+   "text": "En Montecristo estamos obligados a investigar las nuevas tecnologías, pero la novedad no garantiza que una tecnología sea sólida."
+  },
+  {
+   "start": 51.04,
+   "end": 58.36,
+   "text": "Antes de incorporarla, necesitamos comprobar su estabilidad, su funcionamiento y las ventajas que realmente representa."
+  },
+  {
+   "start": 59.22,
+   "end": 61.86,
+   "text": "Porque no basta con implementar una línea tecnológica."
+  },
+  {
+   "start": 62.36,
+   "end": 66.44,
+   "text": "Hay que saber sostenerla, cuidarla y hacerla evolucionar con la empresa."
+  }
+ ],
+ "paragraphs": [
+  "Eje 6. Vigencia y evolución tecnológica.",
+  "Una línea tecnológica puede seguir funcionando y, sin embargo, haber dejado de ser útil para la empresa.",
+  "Por eso, en MIND, distinguimos tres tipos de vigencia: la de los dispositivos físicos, la de las tecnologías utilizadas y la de la propia línea frente a las necesidades cambiantes de la empresa.",
+  "Soporte técnico significa funcionamiento. Soporte técnico evolutivo significa funcionamiento actualizado.",
+  "Buscamos que una línea tecnológica sea capaz de advertir cuándo está perdiendo precisión, y mantenemos un diálogo constante con los responsables de los procesos para comprender cómo evoluciona la empresa.",
+  "En Montecristo estamos obligados a investigar las nuevas tecnologías, pero la novedad no garantiza que una tecnología sea sólida. Antes de incorporarla necesitamos comprobar su estabilidad, su funcionamiento y las ventajas que realmente representa. Porque no basta con implementar una línea tecnológica: hay que saber sostenerla, cuidarla y hacerla evolucionar con la empresa."
+ ]
+}

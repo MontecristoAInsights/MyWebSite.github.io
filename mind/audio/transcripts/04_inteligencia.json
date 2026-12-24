@@ -1,0 +1,86 @@
+{
+ "id": "04_inteligencia",
+ "source_wav": "MIND_04_Eje_Inteligencia_Supervision_y_Decision.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.3,
+   "text": "Eje 4. Inteligencia, supervisión y decisión."
+  },
+  {
+   "start": 4.96,
+   "end": 9.26,
+   "text": "Hay una gran diferencia entre un sistema que nos advierte que algo está sucediendo"
+  },
+  {
+   "start": 9.26,
+   "end": 14.56,
+   "text": "y uno que nos ayuda a comprender qué está sucediendo y qué podemos hacer al respecto."
+  },
+  {
+   "start": 15.28,
+   "end": 17.96,
+   "text": "Supongamos que aumenta la merma en una línea de producción,"
+  },
+  {
+   "start": 17.96,
+   "end": 20.7,
+   "text": "pero tenemos vendido todo lo que producimos."
+  },
+  {
+   "start": 21.1,
+   "end": 25.22,
+   "text": "¿Conviene disminuir la producción o el margen adicional justifica continuar?"
+  },
+  {
+   "start": 25.22,
+   "end": 30.14,
+   "text": "Para saberlo, necesitamos correlacionar variables operativas y económicas."
+  },
+  {
+   "start": 30.74,
+   "end": 35.46,
+   "text": "Aquí es donde la inteligencia artificial puede potenciar extraordinariamente la supervisión."
+  },
+  {
+   "start": 36.0,
+   "end": 39.84,
+   "text": "Puede ayudarnos a interpretar información en el momento, anticipar problemas,"
+  },
+  {
+   "start": 40.38,
+   "end": 44.22,
+   "text": "sugerir alternativas y aprender de las decisiones que toman los responsables."
+  },
+  {
+   "start": 45.02,
+   "end": 49.2,
+   "text": "Dependiendo de la naturaleza del proceso, esa supervisión puede ser automática,"
+  },
+  {
+   "start": 49.68,
+   "end": 54.38,
+   "text": "híbrida o completamente humana, con facultades de decisión claramente definidas."
+  },
+  {
+   "start": 55.22,
+   "end": 57.86,
+   "text": "Lo que buscamos en MIND es precisamente eso,"
+  },
+  {
+   "start": 58.24,
+   "end": 62.98,
+   "text": "que la capacidad de observar y comprender la empresa se traduzca en mejores decisiones."
+  }
+ ],
+ "paragraphs": [
+  "Eje 4. Inteligencia, supervisión y decisión.",
+  "Hay una gran diferencia entre un sistema que nos advierte que algo está sucediendo y uno que nos ayuda a comprender qué está sucediendo y qué podemos hacer al respecto.",
+  "Supongamos que aumenta la merma en una línea de producción, pero tenemos vendido todo lo que producimos. ¿Conviene disminuir la producción o el margen adicional justifica continuar? Para saberlo, necesitamos correlacionar variables operativas y económicas.",
+  "Aquí es donde la inteligencia artificial puede potenciar extraordinariamente la supervisión. Puede ayudarnos a interpretar información en el momento, anticipar problemas, sugerir alternativas y aprender de las decisiones que toman los responsables.",
+  "Dependiendo de la naturaleza del proceso, esa supervisión puede ser automática, híbrida o completamente humana, con facultades de decisión claramente definidas.",
+  "Lo que buscamos en MIND es precisamente eso: que la capacidad de observar y comprender la empresa se traduzca en mejores decisiones."
+ ]
+}

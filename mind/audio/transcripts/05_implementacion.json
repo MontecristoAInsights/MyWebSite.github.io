@@ -1,0 +1,31 @@
+{
+ "id": "05_implementacion",
+ "source_wav": "MIND_05_Eje_Implementacion_y_Adopcion_Tecnologica.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 24.5,
+   "text": "5. Implementación y adopción tecnológica. Instalar tecnología y lograr que forme parte de la naturaleza de una empresa son dos cosas muy distintas. Si una persona llevaba años capturando información y ahora la tecnología lo hace por ella, no se trata simplemente de quitarle esa tarea. Se trata de desarrollar su capacidad de supervisar, contrastar y aprovechar esa información."
+  },
+  {
+   "start": 24.5,
+   "end": 47.0,
+   "text": "Por eso, durante la implementación de una línea tecnológica, trabajamos con quienes realmente la van a utilizar y con el responsable de la misma. Capacitamos, mentoreamos, comunicamos y negociamos los compromisos necesarios para que la persona, el proceso y la tecnología evolucionen juntos. Buscamos disminuir al máximo la curva y el costo de adopción."
+  },
+  {
+   "start": 47.0,
+   "end": 57.4,
+   "text": "Y sabemos que la tecnología se está adoptando cuando el trabajo y la comunicación ocurren naturalmente a través de ella y cuando los responsables saben hacerse cargo de su funcionamiento."
+  }
+ ],
+ "paragraphs": [
+  "Eje 5. Implementación y adopción tecnológica.",
+  "Instalar tecnología y lograr que forme parte de la naturaleza de una empresa son dos cosas muy distintas.",
+  "Si una persona llevaba años capturando información y ahora la tecnología lo hace por ella, no se trata simplemente de quitarle esa tarea: se trata de desarrollar su capacidad de supervisar, contrastar y aprovechar esa información.",
+  "Por eso, durante la implementación de una línea tecnológica, trabajamos con quienes realmente la van a utilizar y con el responsable de la misma. Capacitamos, mentoreamos, comunicamos y negociamos los compromisos necesarios para que la persona, el proceso y la tecnología evolucionen juntos.",
+  "Buscamos disminuir al máximo la curva y el costo de adopción.",
+  "Y sabemos que la tecnología se está adoptando cuando el trabajo y la comunicación ocurren naturalmente a través de ella, y cuando los responsables saben hacerse cargo de su funcionamiento."
+ ]
+}

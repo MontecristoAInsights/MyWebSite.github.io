@@ -1,0 +1,91 @@
+{
+ "id": "01_viabilidad",
+ "source_wav": "MIND_01_Eje_Viabilidad_y_Pertinencia_Tecnologica.wav",
+ "asr": "faster-whisper large-v3-turbo (local)",
+ "edited": true,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.36,
+   "text": "Eje 1. Viabilidad y pertinencia tecnológica."
+  },
+  {
+   "start": 4.02,
+   "end": 8.94,
+   "text": "Cuando llego a una empresa con MIND, no comienzo preguntando qué tecnología quiere comprar."
+  },
+  {
+   "start": 9.76,
+   "end": 15.26,
+   "text": "Comienzo por entender dónde le está costando dinero no saber lo que sucede o enterarse demasiado tarde."
+  },
+  {
+   "start": 16.16,
+   "end": 17.24,
+   "text": "Hay señales muy claras."
+  },
+  {
+   "start": 17.9,
+   "end": 19.78,
+   "text": "Información que no coincide con la realidad."
+  },
+  {
+   "start": 20.4,
+   "end": 21.26,
+   "text": "Trabajo duplicado."
+  },
+  {
+   "start": 21.82,
+   "end": 22.96,
+   "text": "Existencias que no cuadran."
+  },
+  {
+   "start": 23.54,
+   "end": 25.08,
+   "text": "Mermas que no tienen explicación."
+  },
+  {
+   "start": 25.5,
+   "end": 29.7,
+   "text": "En el diagnóstico, partimos de lo que la empresa ya tiene y de lo que ya hace."
+  },
+  {
+   "start": 30.0,
+   "end": 35.28,
+   "text": "A partir de ahí, determinamos dónde podemos generar el mayor efecto sobre su productividad"
+  },
+  {
+   "start": 35.28,
+   "end": 38.32,
+   "text": "y qué tan viable es implementar una línea tecnológica."
+  },
+  {
+   "start": 39.42,
+   "end": 46.28,
+   "text": "Comparamos alternativas, no solamente por su costo económico, sino por su efectividad, su vigencia y el costo de su adopción."
+  },
+  {
+   "start": 46.98,
+   "end": 50.16,
+   "text": "Incluso podemos simular sus efectos antes de tomar una decisión."
+  },
+  {
+   "start": 50.98,
+   "end": 53.62,
+   "text": "Porque no se trata de venderle tecnología a una empresa."
+  },
+  {
+   "start": 54.24,
+   "end": 59.78,
+   "text": "Se trata de incorporar la tecnología que realmente necesita, en el lugar y en el momento adecuados."
+  }
+ ],
+ "paragraphs": [
+  "Eje 1. Viabilidad y pertinencia tecnológica.",
+  "Cuando llego a una empresa con MIND, no comienzo preguntando qué tecnología quiere comprar. Comienzo por entender dónde le está costando dinero no saber lo que sucede o enterarse demasiado tarde.",
+  "Hay señales muy claras: información que no coincide con la realidad, trabajo duplicado, existencias que no cuadran, mermas que no tienen explicación.",
+  "En el diagnóstico partimos de lo que la empresa ya tiene y de lo que ya hace. A partir de ahí determinamos dónde podemos generar el mayor efecto sobre su productividad y qué tan viable es implementar una línea tecnológica.",
+  "Comparamos alternativas no solamente por su costo económico, sino por su efectividad, su vigencia y el costo de su adopción. Incluso podemos simular sus efectos antes de tomar una decisión.",
+  "Porque no se trata de venderle tecnología a una empresa. Se trata de incorporar la tecnología que realmente necesita, en el lugar y en el momento adecuados."
+ ]
+}

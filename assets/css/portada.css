@@ -397,3 +397,8 @@ a.product:hover .p-logo { opacity: .86; }
   .p-logo--evos { height: 58px; }
   .p-logo--aura { height: 76px; }
 }
+
+/* ---------- MIND (producto 03) ---------- */
+.p-logo--mind { height: 92px; }
+@media (max-width: 980px) { .p-logo--mind { height: 72px; } }
+@media (max-width: 620px) { .p-logo--mind { height: 62px; } }
