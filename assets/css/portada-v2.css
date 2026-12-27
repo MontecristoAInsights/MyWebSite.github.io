@@ -441,8 +441,8 @@ body { background: var(--petroleo-abismo); }
 
 /* ---------- cabecera editorial secundaria ---------- */
 .sel-top { text-align: center; display: flex; flex-direction: column; align-items: center; }
-.masthead-mark { margin: 0 0 .55rem; }
-.masthead-mark img { display: block; height: clamp(40px, 4.4vw, 56px); width: auto; border-radius: 7px; box-shadow: 0 14px 34px -16px rgba(0, 0, 0, .65); }
+.masthead-mark { margin: 0 0 .65rem; }
+.masthead-mark img { display: block; height: clamp(48px, 5vw, 66px); width: auto; }
 .masthead-title {
   display: flex; align-items: center; justify-content: center; gap: clamp(12px, 2vw, 22px);
   margin: 0 0 .5rem; font-family: var(--display); font-weight: 400; letter-spacing: .015em;
@@ -669,8 +669,8 @@ html:not(.js) .slide-scene { opacity: 1; height: auto; aspect-ratio: 600 / 420; 
 /* ---------- móvil: una pantalla exacta; la respuesta se ajusta al espacio disponible ---------- */
 @media (max-width: 860px) {
   .selector2 { display: flex; flex-direction: column; min-height: calc(100dvh - 58px); padding-block: .45rem .7rem; }
-  .masthead-mark { margin-bottom: .4rem; }
-  .masthead-mark img { height: 34px; border-radius: 5px; }
+  .masthead-mark { margin-bottom: .45rem; }
+  .masthead-mark img { height: 40px; }
   .masthead-title { font-size: clamp(1.34rem, 6.2vw, 1.62rem); margin-bottom: .35rem; }
   .mh-rule { width: 18px; }
   .sel-top h1 { font-size: 1.02rem; }
