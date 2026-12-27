@@ -1,0 +1,37 @@
+{
+ "id": "evos",
+ "name": "EVOS",
+ "question": "¿Su empresa depende de usted para todo? Y si es así, ¿por qué?",
+ "guion": "Porque, cuando el trabajo no está definido, tener contento al dueño puede confundirse con hacer bien el trabajo. EVOS profesionaliza a las personas y sus procesos, para que la empresa tenga capacidad propia de operar.",
+ "transcript": [
+  "Porque, cuando el trabajo no está definido, tener contento al dueño puede confundirse con hacer bien el trabajo.",
+  "EVOS profesionaliza a las personas y sus procesos, para que la empresa tenga capacidad propia de operar."
+ ],
+ "duracion_medida_s": 13.75,
+ "beats": [
+  {
+   "t": 0.0,
+   "frase": "no está definido"
+  },
+  {
+   "t": 2.6,
+   "frase": "contento al dueño"
+  },
+  {
+   "t": 7.44,
+   "frase": "EVOS profesionaliza"
+  },
+  {
+   "t": 10.86,
+   "frase": "capacidad propia de operar"
+  }
+ ],
+ "cta": "https://montecristoainsights.com/evos/",
+ "estado": "published",
+ "capas": [
+  "b1",
+  "b2",
+  "b3",
+  "b4"
+ ]
+}

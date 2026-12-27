@@ -1,0 +1,237 @@
+{
+ "file": "03_PORTADA_MIND_Respuesta_MASTER.wav",
+ "duration": 16.74,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.72,
+   "text": "Quizás su empresa ya tenga la tecnología, pero no esté conectada.",
+   "words": [
+    {
+     "w": " Quizás",
+     "s": 0.0,
+     "e": 0.3
+    },
+    {
+     "w": " su",
+     "s": 0.3,
+     "e": 0.46
+    },
+    {
+     "w": " empresa",
+     "s": 0.46,
+     "e": 0.8
+    },
+    {
+     "w": " ya",
+     "s": 0.8,
+     "e": 1.04
+    },
+    {
+     "w": " tenga",
+     "s": 1.04,
+     "e": 1.32
+    },
+    {
+     "w": " la",
+     "s": 1.32,
+     "e": 1.48
+    },
+    {
+     "w": " tecnología,",
+     "s": 1.48,
+     "e": 1.98
+    },
+    {
+     "w": " pero",
+     "s": 2.28,
+     "e": 2.7
+    },
+    {
+     "w": " no",
+     "s": 2.7,
+     "e": 2.96
+    },
+    {
+     "w": " esté",
+     "s": 2.96,
+     "e": 3.2
+    },
+    {
+     "w": " conectada.",
+     "s": 3.2,
+     "e": 3.72
+    }
+   ]
+  },
+  {
+   "start": 3.9,
+   "end": 9.02,
+   "text": "Y donde la información no fluye, hay puntos ciegos que a algunos les conviene conservar.",
+   "words": [
+    {
+     "w": " Y",
+     "s": 3.9,
+     "e": 4.34
+    },
+    {
+     "w": " donde",
+     "s": 4.34,
+     "e": 4.54
+    },
+    {
+     "w": " la",
+     "s": 4.54,
+     "e": 4.66
+    },
+    {
+     "w": " información",
+     "s": 4.66,
+     "e": 5.1
+    },
+    {
+     "w": " no",
+     "s": 5.1,
+     "e": 5.44
+    },
+    {
+     "w": " fluye,",
+     "s": 5.44,
+     "e": 5.88
+    },
+    {
+     "w": " hay",
+     "s": 6.08,
+     "e": 6.32
+    },
+    {
+     "w": " puntos",
+     "s": 6.32,
+     "e": 6.62
+    },
+    {
+     "w": " ciegos",
+     "s": 6.62,
+     "e": 7.06
+    },
+    {
+     "w": " que",
+     "s": 7.06,
+     "e": 7.24
+    },
+    {
+     "w": " a",
+     "s": 7.24,
+     "e": 7.36
+    },
+    {
+     "w": " algunos",
+     "s": 7.36,
+     "e": 7.6
+    },
+    {
+     "w": " les",
+     "s": 7.6,
+     "e": 7.88
+    },
+    {
+     "w": " conviene",
+     "s": 7.88,
+     "e": 8.42
+    },
+    {
+     "w": " conservar.",
+     "s": 8.42,
+     "e": 9.02
+    }
+   ]
+  },
+  {
+   "start": 9.84,
+   "end": 16.38,
+   "text": "MIND integra sus sistemas, sensores e indicadores para que usted pueda ver dónde está perdiendo productividad.",
+   "words": [
+    {
+     "w": " MIND",
+     "s": 9.84,
+     "e": 10.32
+    },
+    {
+     "w": " integra",
+     "s": 10.32,
+     "e": 10.88
+    },
+    {
+     "w": " sus",
+     "s": 10.88,
+     "e": 11.08
+    },
+    {
+     "w": " sistemas,",
+     "s": 11.08,
+     "e": 11.6
+    },
+    {
+     "w": " sensores",
+     "s": 11.92,
+     "e": 12.42
+    },
+    {
+     "w": " e",
+     "s": 12.42,
+     "e": 12.6
+    },
+    {
+     "w": " indicadores",
+     "s": 12.6,
+     "e": 13.1
+    },
+    {
+     "w": " para",
+     "s": 13.1,
+     "e": 13.6
+    },
+    {
+     "w": " que",
+     "s": 13.6,
+     "e": 13.74
+    },
+    {
+     "w": " usted",
+     "s": 13.74,
+     "e": 13.94
+    },
+    {
+     "w": " pueda",
+     "s": 13.94,
+     "e": 14.26
+    },
+    {
+     "w": " ver",
+     "s": 14.26,
+     "e": 14.44
+    },
+    {
+     "w": " dónde",
+     "s": 14.44,
+     "e": 14.8
+    },
+    {
+     "w": " está",
+     "s": 14.8,
+     "e": 15.16
+    },
+    {
+     "w": " perdiendo",
+     "s": 15.16,
+     "e": 15.68
+    },
+    {
+     "w": " productividad.",
+     "s": 15.68,
+     "e": 16.38
+    }
+   ]
+  }
+ ]
+}

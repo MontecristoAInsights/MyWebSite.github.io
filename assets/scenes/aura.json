@@ -1,0 +1,48 @@
+{
+ "id": "aura",
+ "name": "AURA",
+ "question": "¿Sabe qué opinan sus clientes de su empresa? ¿Le interesa saberlo?",
+ "guion": "Si usted no sabe por qué lo eligen sus clientes, corre el riesgo de que alguien más sí lo sepa. Y se los gane. AURA profesionaliza la atención al cliente para comprender sus necesidades y anticiparse a ellas.",
+ "transcript": [
+  "Si usted no sabe por qué lo eligen sus clientes, corre el riesgo de que alguien más sí lo sepa.",
+  "Y se los gane.",
+  "AURA profesionaliza la atención al cliente para comprender sus necesidades y anticiparse a ellas."
+ ],
+ "duracion_medida_s": 13.65,
+ "beats": [
+  {
+   "t": 0.0,
+   "frase": "no sabe por qué lo eligen"
+  },
+  {
+   "t": 3.02,
+   "frase": "alguien más sí lo sepa"
+  },
+  {
+   "t": 5.98,
+   "frase": "Y se los gane."
+  },
+  {
+   "t": 7.96,
+   "frase": "AURA profesionaliza"
+  },
+  {
+   "t": 10.48,
+   "frase": "comprender sus necesidades"
+  },
+  {
+   "t": 12.24,
+   "frase": "anticiparse a ellas"
+  }
+ ],
+ "cta": "https://montecristoainsights.com/aura/",
+ "estado": "published",
+ "capas": [
+  "b1",
+  "b2",
+  "b3",
+  "b4",
+  "b5",
+  "b6"
+ ]
+}

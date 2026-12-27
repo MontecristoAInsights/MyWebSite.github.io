@@ -1,0 +1,195 @@
+{
+ "file": "01_PORTADA_EVOS_Respuesta_MASTER.wav",
+ "duration": 13.75,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.52,
+   "text": "Porque cuando el trabajo no está definido, tener contento al dueño puede confundirse con hacer bien el trabajo.",
+   "words": [
+    {
+     "w": " Porque",
+     "s": 0.0,
+     "e": 0.24
+    },
+    {
+     "w": " cuando",
+     "s": 0.24,
+     "e": 0.66
+    },
+    {
+     "w": " el",
+     "s": 0.66,
+     "e": 0.82
+    },
+    {
+     "w": " trabajo",
+     "s": 0.82,
+     "e": 1.18
+    },
+    {
+     "w": " no",
+     "s": 1.18,
+     "e": 1.54
+    },
+    {
+     "w": " está",
+     "s": 1.54,
+     "e": 1.8
+    },
+    {
+     "w": " definido,",
+     "s": 1.8,
+     "e": 2.38
+    },
+    {
+     "w": " tener",
+     "s": 2.6,
+     "e": 2.96
+    },
+    {
+     "w": " contento",
+     "s": 2.96,
+     "e": 3.54
+    },
+    {
+     "w": " al",
+     "s": 3.54,
+     "e": 3.66
+    },
+    {
+     "w": " dueño",
+     "s": 3.66,
+     "e": 4.06
+    },
+    {
+     "w": " puede",
+     "s": 4.06,
+     "e": 4.38
+    },
+    {
+     "w": " confundirse",
+     "s": 4.38,
+     "e": 5.16
+    },
+    {
+     "w": " con",
+     "s": 5.16,
+     "e": 5.34
+    },
+    {
+     "w": " hacer",
+     "s": 5.34,
+     "e": 5.64
+    },
+    {
+     "w": " bien",
+     "s": 5.64,
+     "e": 5.94
+    },
+    {
+     "w": " el",
+     "s": 5.94,
+     "e": 6.14
+    },
+    {
+     "w": " trabajo.",
+     "s": 6.14,
+     "e": 6.52
+    }
+   ]
+  },
+  {
+   "start": 7.44,
+   "end": 13.5,
+   "text": "Evos profesionaliza a las personas y sus procesos para que la empresa tenga capacidad propia de operar.",
+   "words": [
+    {
+     "w": " Evos",
+     "s": 7.44,
+     "e": 7.76
+    },
+    {
+     "w": " profesionaliza",
+     "s": 7.76,
+     "e": 8.58
+    },
+    {
+     "w": " a",
+     "s": 8.58,
+     "e": 8.72
+    },
+    {
+     "w": " las",
+     "s": 8.72,
+     "e": 8.82
+    },
+    {
+     "w": " personas",
+     "s": 8.82,
+     "e": 9.26
+    },
+    {
+     "w": " y",
+     "s": 9.26,
+     "e": 9.56
+    },
+    {
+     "w": " sus",
+     "s": 9.56,
+     "e": 9.74
+    },
+    {
+     "w": " procesos",
+     "s": 9.74,
+     "e": 10.4
+    },
+    {
+     "w": " para",
+     "s": 10.4,
+     "e": 10.86
+    },
+    {
+     "w": " que",
+     "s": 10.86,
+     "e": 11.04
+    },
+    {
+     "w": " la",
+     "s": 11.04,
+     "e": 11.18
+    },
+    {
+     "w": " empresa",
+     "s": 11.18,
+     "e": 11.52
+    },
+    {
+     "w": " tenga",
+     "s": 11.52,
+     "e": 11.82
+    },
+    {
+     "w": " capacidad",
+     "s": 11.82,
+     "e": 12.28
+    },
+    {
+     "w": " propia",
+     "s": 12.28,
+     "e": 12.78
+    },
+    {
+     "w": " de",
+     "s": 12.78,
+     "e": 13.04
+    },
+    {
+     "w": " operar.",
+     "s": 13.04,
+     "e": 13.5
+    }
+   ]
+  }
+ ]
+}

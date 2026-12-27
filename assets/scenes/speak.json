@@ -1,0 +1,42 @@
+{
+ "id": "speak",
+ "name": "S-Peak",
+ "question": "¿Sus gerentes dirigen a sus equipos o es al revés?",
+ "guion": "En S-Peak fortalecemos las habilidades lingüísticas y de gestión de sus gerentes para que la narrativa directiva permee la operación, y no al revés. Para que sepan conducir a sus equipos y cuidar la industria que sostiene a su empresa.",
+ "transcript": [
+  "En S-Peak fortalecemos las habilidades lingüísticas y de gestión de sus gerentes para que la narrativa directiva permee la operación, y no al revés.",
+  "Para que sepan conducir a sus equipos y cuidar la industria que sostiene a su empresa."
+ ],
+ "duracion_medida_s": 13.81,
+ "beats": [
+  {
+   "t": 0.0,
+   "frase": "fortalecemos las habilidades"
+  },
+  {
+   "t": 4.36,
+   "frase": "la narrativa directiva permee la operación"
+  },
+  {
+   "t": 7.68,
+   "frase": "y no al revés"
+  },
+  {
+   "t": 9.04,
+   "frase": "sepan conducir a sus equipos"
+  },
+  {
+   "t": 11.12,
+   "frase": "cuidar la industria que sostiene a su empresa"
+  }
+ ],
+ "cta": "https://wa.me/523332559365?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20S-Peak%20y%20el%20estado%20de%20su%20desarrollo.",
+ "estado": "preview",
+ "capas": [
+  "b1",
+  "b2",
+  "b3",
+  "b4",
+  "b5"
+ ]
+}

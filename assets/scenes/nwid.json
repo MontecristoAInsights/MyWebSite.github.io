@@ -1,0 +1,41 @@
+{
+ "id": "nwid",
+ "name": "NWiD",
+ "question": "¿Conoce a sus afiliados lo suficiente para que sigan eligiendo a su asociación?",
+ "guion": "Si sus afiliados tienen que encontrar por sí mismos con quién vincularse, ¿qué está haciendo su asociación para que se queden? NWiD transforma el networking en un servicio continuo de formación, seguimiento y vinculación inteligente, incluso después de cada evento.",
+ "transcript": [
+  "Si sus afiliados tienen que encontrar por sí mismos con quién vincularse, ¿qué está haciendo su asociación para que se queden?",
+  "NWiD transforma el networking en un servicio continuo de formación, seguimiento y vinculación inteligente, incluso después de cada evento."
+ ],
+ "duracion_medida_s": 16.02,
+ "beats": [
+  {
+   "t": 0.0,
+   "frase": "tienen que encontrar por sí mismos"
+  },
+  {
+   "t": 4.22,
+   "frase": "¿qué está haciendo su asociación"
+  },
+  {
+   "t": 7.24,
+   "frase": "NWiD transforma el networking"
+  },
+  {
+   "t": 10.76,
+   "frase": "formación, seguimiento y vinculación"
+  },
+  {
+   "t": 14.0,
+   "frase": "incluso después de cada evento"
+  }
+ ],
+ "cta": "https://wa.me/523332559365?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20NWiD%20y%20el%20estado%20de%20su%20desarrollo.",
+ "estado": "preview",
+ "capas": [
+  "b1",
+  "b3",
+  "b4",
+  "b5"
+ ]
+}

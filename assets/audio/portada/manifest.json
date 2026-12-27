@@ -1,0 +1,251 @@
+{
+ "generated_for": "PORTADA_V2_LOCAL",
+ "nota": "Maestros WAV intactos (copia byte a byte, SHA-256 verificado contra directriz); derivados AAC/MP3 sin cambio de ganancia, sin recorte de silencio; duraciones y niveles medidos con ffprobe/ffmpeg.",
+ "audios": [
+  {
+   "id": "evos",
+   "master": {
+    "dur": 13.75,
+    "codec": "pcm_s16le",
+    "sr": 24000,
+    "ch": 1,
+    "kbps": 384
+   },
+   "master_sha256": "762831cbe370e0c28d484f4e836e977c1ed211eec9999feee21551b62f8d7789",
+   "master_bytes": 660044,
+   "master_dur_s": 13.75,
+   "m4a": {
+    "file": "evos.m4a",
+    "bytes": 176673,
+    "sha256": "ec51f7b07cfe5740684d314aaaf6c69fdb8e6f9e9d8bd4478986ed43a9c5a0c2",
+    "info": {
+     "dur": 13.75,
+     "codec": "aac",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 101
+    }
+   },
+   "mp3": {
+    "file": "evos.mp3",
+    "bytes": 221143,
+    "sha256": "eaa63cf3c88ad47b9c9aa36afcb02a20534eb07f5866cb446e6cc7e99ddabe12",
+    "info": {
+     "dur": 13.75,
+     "codec": "mp3",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 128
+    }
+   },
+   "levels_master": {
+    "lufs_integrated": -21.0,
+    "true_peak_dbfs": -4.0,
+    "mean_volume_db": -21.4,
+    "max_volume_db": -4.0
+   },
+   "levels_m4a": {
+    "lufs_integrated": -21.1,
+    "true_peak_dbfs": -3.9,
+    "mean_volume_db": -21.4,
+    "max_volume_db": -4.0
+   }
+  },
+  {
+   "id": "aura",
+   "master": {
+    "dur": 13.65,
+    "codec": "pcm_s16le",
+    "sr": 24000,
+    "ch": 1,
+    "kbps": 384
+   },
+   "master_sha256": "187763a0384a912b902340582c506f328f51c8b1a0faec00e7dffb8d655e7ff8",
+   "master_bytes": 655244,
+   "master_dur_s": 13.65,
+   "m4a": {
+    "file": "aura.m4a",
+    "bytes": 174105,
+    "sha256": "8be3503988e50c24c413cee5bcc2211fb93eadcafb17dad1b56937632eab7e26",
+    "info": {
+     "dur": 13.65,
+     "codec": "aac",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 100
+    }
+   },
+   "mp3": {
+    "file": "aura.mp3",
+    "bytes": 219471,
+    "sha256": "f0350d50d5942a6726727b1ccf54fd7eaec7bcbc5da3ec793842bb5b59e288e5",
+    "info": {
+     "dur": 13.65,
+     "codec": "mp3",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 128
+    }
+   },
+   "levels_master": {
+    "lufs_integrated": -17.8,
+    "true_peak_dbfs": -1.5,
+    "mean_volume_db": -17.9,
+    "max_volume_db": -1.5
+   },
+   "levels_m4a": {
+    "lufs_integrated": -17.9,
+    "true_peak_dbfs": -1.5,
+    "mean_volume_db": -17.9,
+    "max_volume_db": -1.5
+   }
+  },
+  {
+   "id": "mind",
+   "master": {
+    "dur": 16.74,
+    "codec": "pcm_s16le",
+    "sr": 24000,
+    "ch": 1,
+    "kbps": 384
+   },
+   "master_sha256": "28fb1532523bacfae35137a04193abba590218eaf608f3da741da95de70302d6",
+   "master_bytes": 803564,
+   "master_dur_s": 16.74,
+   "m4a": {
+    "file": "mind.m4a",
+    "bytes": 213385,
+    "sha256": "f052577b04d8ccd941aaf3f831f5f72578fd1160348f988d7e7a86640821fdc0",
+    "info": {
+     "dur": 16.74,
+     "codec": "aac",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 100
+    }
+   },
+   "mp3": {
+    "file": "mind.mp3",
+    "bytes": 268790,
+    "sha256": "a5b9ebe7681562ea0a670d7c97b5c97682a6a96ab0c1ab1fa17ffc052e4e8bad",
+    "info": {
+     "dur": 16.74,
+     "codec": "mp3",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 128
+    }
+   },
+   "levels_master": {
+    "lufs_integrated": -19.5,
+    "true_peak_dbfs": -1.8,
+    "mean_volume_db": -19.9,
+    "max_volume_db": -1.8
+   },
+   "levels_m4a": {
+    "lufs_integrated": -19.6,
+    "true_peak_dbfs": -1.8,
+    "mean_volume_db": -19.9,
+    "max_volume_db": -1.8
+   }
+  },
+  {
+   "id": "nwid",
+   "master": {
+    "dur": 16.02,
+    "codec": "pcm_s16le",
+    "sr": 24000,
+    "ch": 1,
+    "kbps": 384
+   },
+   "master_sha256": "60bad73f49049722485cfa034206275fdaced4ce95c8a6460dca21d9dce7b388",
+   "master_bytes": 769004,
+   "master_dur_s": 16.02,
+   "m4a": {
+    "file": "nwid.m4a",
+    "bytes": 205609,
+    "sha256": "c93e487963352f7cecbb90c3d20517ef86ade331ee9bfefe9e630f604930fc5f",
+    "info": {
+     "dur": 16.02,
+     "codec": "aac",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 101
+    }
+   },
+   "mp3": {
+    "file": "nwid.mp3",
+    "bytes": 257505,
+    "sha256": "4d78ef1f46307df1da3f4a25f92d9c5825efa2418490c668062e83547e0c9466",
+    "info": {
+     "dur": 16.02,
+     "codec": "mp3",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 128
+    }
+   },
+   "levels_master": {
+    "lufs_integrated": -21.1,
+    "true_peak_dbfs": -1.7,
+    "mean_volume_db": -21.9,
+    "max_volume_db": -1.7
+   },
+   "levels_m4a": {
+    "lufs_integrated": -21.2,
+    "true_peak_dbfs": -1.6,
+    "mean_volume_db": -22.0,
+    "max_volume_db": -1.6
+   }
+  },
+  {
+   "id": "speak",
+   "master": {
+    "dur": 13.81,
+    "codec": "pcm_s16le",
+    "sr": 24000,
+    "ch": 1,
+    "kbps": 384
+   },
+   "master_sha256": "d30e264f9569bbb2786ecbbc3de05cb7e3fed2d5e9d0ce63b0779314d359749c",
+   "master_bytes": 662924,
+   "master_dur_s": 13.81,
+   "m4a": {
+    "file": "speak.m4a",
+    "bytes": 177457,
+    "sha256": "9607b2986a959d5992eebfbb5e70d3994f35b1544b10094d8915ac1b66506d25",
+    "info": {
+     "dur": 13.81,
+     "codec": "aac",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 101
+    }
+   },
+   "mp3": {
+    "file": "speak.mp3",
+    "bytes": 221979,
+    "sha256": "c7a5aac12bc5cdcc700969e47c5d65e482929cc201b0498fcd775cca7d54944a",
+    "info": {
+     "dur": 13.81,
+     "codec": "mp3",
+     "sr": 44100,
+     "ch": 1,
+     "kbps": 128
+    }
+   },
+   "levels_master": {
+    "lufs_integrated": -18.5,
+    "true_peak_dbfs": -2.7,
+    "mean_volume_db": -18.1,
+    "max_volume_db": -2.7
+   },
+   "levels_m4a": {
+    "lufs_integrated": -18.6,
+    "true_peak_dbfs": -2.7,
+    "mean_volume_db": -18.2,
+    "max_volume_db": -2.7
+   }
+  }
+ ]
+}

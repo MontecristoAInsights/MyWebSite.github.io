@@ -1,0 +1,43 @@
+{
+ "id": "mind",
+ "name": "MIND",
+ "question": "¿Sospecha que su empresa podría ser más productiva?",
+ "guion": "Quizá su empresa ya tenga la tecnología, pero no esté conectada. Y donde la información no fluye, hay puntos ciegos que a algunos les conviene conservar. MIND integra sus sistemas, sensores e indicadores para que usted pueda ver dónde está perdiendo productividad.",
+ "transcript": [
+  "Quizá su empresa ya tenga la tecnología, pero no esté conectada.",
+  "Y donde la información no fluye, hay puntos ciegos que a algunos les conviene conservar.",
+  "MIND integra sus sistemas, sensores e indicadores para que usted pueda ver dónde está perdiendo productividad."
+ ],
+ "duracion_medida_s": 16.74,
+ "beats": [
+  {
+   "t": 0.0,
+   "frase": "ya tenga la tecnología"
+  },
+  {
+   "t": 2.28,
+   "frase": "pero no esté conectada"
+  },
+  {
+   "t": 6.08,
+   "frase": "puntos ciegos"
+  },
+  {
+   "t": 9.84,
+   "frase": "MIND integra"
+  },
+  {
+   "t": 13.6,
+   "frase": "ver dónde está perdiendo productividad"
+  }
+ ],
+ "cta": "https://montecristoainsights.com/mind/",
+ "estado": "published",
+ "capas": [
+  "b1",
+  "b2",
+  "b3",
+  "b4",
+  "b5"
+ ]
+}
