@@ -430,3 +430,50 @@ html:not(.aura-ready) .scene-svg [data-in], html:not(.aura-ready) .scene-svg [da
   .track { transition: none; }
 }
 html[data-reduced-motion="true"] .track { transition: none; }
+/* AURA · Arte SOL v1. Sólo #experiencia-aura; conservar Ideas clave y navegación.
+   Cargar AL FINAL de assets/css/experience.css. */
+#experiencia-aura .exp-main { container-type:inline-size; container-name:aura-stage; }
+#experiencia-aura .scene { grid-template-columns:minmax(220px,27%) minmax(0,1fr); min-height:0; align-items:start; }
+#experiencia-aura .scene-copy { min-width:0; align-self:stretch; padding:clamp(14px,1.5vw,22px); gap:8px; }
+#experiencia-aura .scene-lead { max-width:none; }
+#experiencia-aura .scene-points { display:grid; min-width:0; width:auto; margin-top:14px; padding:7px 0 0; }
+#experiencia-aura .scene-points li { min-width:0; white-space:normal; overflow-wrap:normal; word-break:normal; }
+#experiencia-aura .scene-visual { min-width:0; min-height:0; padding:12px 13px 10px; margin:0; border:0; background:var(--blanco); }
+#experiencia-aura .visual-frame { display:block; flex:0 0 auto; min-width:0; min-height:0; height:auto; padding:0; margin:0; border:0; background:transparent; overflow:visible; }
+#experiencia-aura .visual-frame > svg.scene-svg { width:100%; height:auto; max-height:none; min-height:0; background:transparent!important; margin:0; padding:0; overflow:visible; }
+#experiencia-aura .visual-frame > svg.scene-svg:not(.scene-svg--m) { display:block; }
+#experiencia-aura .visual-frame > svg.scene-svg--m { display:none; }
+#experiencia-aura .visual-caption { margin-top:3px; padding-top:7px; border-top:1px solid var(--linea); }
+#experiencia-aura .beat-caption { min-height:0; }
+html:not(.aura-ready) #experiencia-aura .aura-frame:not([data-in="6"]) { display:none; }
+html:not(.aura-ready) #experiencia-aura .aura-frame[data-in="6"] { opacity:1!important; }
+
+@container aura-stage (max-width:800px) {
+  #experiencia-aura .scene { display:flex; flex-direction:column; align-items:stretch; }
+  #experiencia-aura .scene-copy { display:contents; }
+  #experiencia-aura .scene-eyebrow { order:1; margin:14px 16px 0; }
+  #experiencia-aura .scene-title { order:2; margin:5px 16px 0; }
+  #experiencia-aura .scene-visual { order:3; padding:9px 13px; margin:8px 0 0; }
+  #experiencia-aura .scene-lead { order:4; margin:8px 16px 0; }
+  #experiencia-aura .scene-points { order:5; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:10px 16px 12px; }
+  #experiencia-aura .scene-points li { border:0; }
+}
+@media (min-width:641px) and (max-width:900px) {
+  #experiencia-aura .scene-visual { max-width:800px; width:100%; align-self:center; }
+}
+@media (max-width:640px) {
+  #experiencia-aura .scene { display:flex; flex-direction:column; align-items:stretch; }
+  #experiencia-aura .scene-copy { display:contents; }
+  html.aura-ready #experiencia-aura .scene { overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; overscroll-behavior-y:auto; }
+  #experiencia-aura .scene-eyebrow { order:1; margin:10px 12px 0; flex:none; }
+  #experiencia-aura .scene-title { order:2; margin:4px 12px 0; font-size:clamp(1.13rem,5.2vw,1.4rem); flex:none; }
+  html.aura-ready #experiencia-aura .scene-visual, #experiencia-aura .scene-visual { order:3; display:block; flex:0 0 auto; width:auto; margin:6px 0 0; padding:4px 5px 5px; }
+  html.aura-ready #experiencia-aura .visual-frame, #experiencia-aura .visual-frame { display:block; flex:none; min-height:0; height:auto; overflow:visible; padding:0; }
+  #experiencia-aura .visual-frame > svg.scene-svg:not(.scene-svg--m) { display:none; }
+  html.aura-ready #experiencia-aura .visual-frame > svg.scene-svg--m, #experiencia-aura .visual-frame > svg.scene-svg--m { display:block; width:100%; height:auto; max-height:none; max-width:none; flex:none; }
+  #experiencia-aura .scene-lead, html.aura-ready #experiencia-aura .scene-lead { order:4; flex:none; margin:7px 12px 0; font-size:.83rem; line-height:1.4; }
+  #experiencia-aura .scene-points, html.aura-ready #experiencia-aura .scene-points { order:5; display:grid; grid-template-columns:minmax(0,1fr); gap:0; flex:none; margin:9px 12px 10px; padding:4px 0 0; }
+  #experiencia-aura .scene-points li { padding:5px 0; font-size:.8rem; line-height:1.38; border-bottom:1px solid rgba(34,51,59,.14); }
+  #experiencia-aura .visual-caption, html.aura-ready #experiencia-aura .visual-caption { display:grid; margin:0 7px; padding:5px 0 0; grid-template-columns:auto minmax(0,1fr); gap:6px; }
+  #experiencia-aura .beat-caption, html.aura-ready #experiencia-aura .beat-caption { display:block; font-size:.72rem; line-height:1.3; -webkit-line-clamp:unset; overflow:visible; }
+}
