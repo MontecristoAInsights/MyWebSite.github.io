@@ -430,3 +430,50 @@ html:not(.mind-ready) .scene-svg [data-in], html:not(.mind-ready) .scene-svg [da
   .track { transition: none; }
 }
 html[data-reduced-motion="true"] .track { transition: none; }
+/* MIND · Arte SOL v1. Sólo #experiencia-mind; conservar Ideas clave y navegación.
+   Cargar AL FINAL de assets/css/experience.css. */
+#experiencia-mind .exp-main { container-type:inline-size; container-name:mind-stage; }
+#experiencia-mind .scene { grid-template-columns:minmax(220px,27%) minmax(0,1fr); min-height:0; align-items:start; }
+#experiencia-mind .scene-copy { min-width:0; align-self:stretch; padding:clamp(14px,1.5vw,22px); gap:8px; }
+#experiencia-mind .scene-lead { max-width:none; }
+#experiencia-mind .scene-points { display:grid; min-width:0; width:auto; margin-top:14px; padding:7px 0 0; }
+#experiencia-mind .scene-points li { min-width:0; white-space:normal; overflow-wrap:normal; word-break:normal; }
+#experiencia-mind .scene-visual { min-width:0; min-height:0; padding:12px 13px 10px; margin:0; border:0; background:var(--blanco); }
+#experiencia-mind .visual-frame { display:block; flex:0 0 auto; min-width:0; min-height:0; height:auto; padding:0; margin:0; border:0; background:transparent; overflow:visible; }
+#experiencia-mind .visual-frame > svg.scene-svg { width:100%; height:auto; max-height:none; min-height:0; background:transparent!important; margin:0; padding:0; overflow:visible; }
+#experiencia-mind .visual-frame > svg.scene-svg:not(.scene-svg--m) { display:block; }
+#experiencia-mind .visual-frame > svg.scene-svg--m { display:none; }
+#experiencia-mind .visual-caption { margin-top:3px; padding-top:7px; border-top:1px solid var(--linea); }
+#experiencia-mind .beat-caption { min-height:0; }
+html:not(.mind-ready) #experiencia-mind .mind-frame:not([data-in="6"]) { display:none; }
+html:not(.mind-ready) #experiencia-mind .mind-frame[data-in="6"] { opacity:1!important; }
+
+@container mind-stage (max-width:800px) {
+  #experiencia-mind .scene { display:flex; flex-direction:column; align-items:stretch; }
+  #experiencia-mind .scene-copy { display:contents; }
+  #experiencia-mind .scene-eyebrow { order:1; margin:14px 16px 0; }
+  #experiencia-mind .scene-title { order:2; margin:5px 16px 0; }
+  #experiencia-mind .scene-visual { order:3; padding:9px 13px; margin:8px 0 0; }
+  #experiencia-mind .scene-lead { order:4; margin:8px 16px 0; }
+  #experiencia-mind .scene-points { order:5; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:10px 16px 12px; }
+  #experiencia-mind .scene-points li { border:0; }
+}
+@media (min-width:641px) and (max-width:900px) {
+  #experiencia-mind .scene-visual { max-width:800px; width:100%; align-self:center; }
+}
+@media (max-width:640px) {
+  #experiencia-mind .scene { display:flex; flex-direction:column; align-items:stretch; }
+  #experiencia-mind .scene-copy { display:contents; }
+  html.mind-ready #experiencia-mind .scene { overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; overscroll-behavior-y:auto; }
+  #experiencia-mind .scene-eyebrow { order:1; margin:10px 12px 0; flex:none; }
+  #experiencia-mind .scene-title { order:2; margin:4px 12px 0; font-size:clamp(1.13rem,5.2vw,1.4rem); flex:none; }
+  html.mind-ready #experiencia-mind .scene-visual, #experiencia-mind .scene-visual { order:3; display:block; flex:0 0 auto; width:auto; margin:6px 0 0; padding:4px 5px 5px; }
+  html.mind-ready #experiencia-mind .visual-frame, #experiencia-mind .visual-frame { display:block; flex:none; min-height:0; height:auto; overflow:visible; padding:0; }
+  #experiencia-mind .visual-frame > svg.scene-svg:not(.scene-svg--m) { display:none; }
+  html.mind-ready #experiencia-mind .visual-frame > svg.scene-svg--m, #experiencia-mind .visual-frame > svg.scene-svg--m { display:block; width:100%; height:auto; max-height:none; max-width:none; flex:none; }
+  #experiencia-mind .scene-lead, html.mind-ready #experiencia-mind .scene-lead { order:4; flex:none; margin:7px 12px 0; font-size:.83rem; line-height:1.4; }
+  #experiencia-mind .scene-points, html.mind-ready #experiencia-mind .scene-points { order:5; display:grid; grid-template-columns:minmax(0,1fr); gap:0; flex:none; margin:9px 12px 10px; padding:4px 0 0; }
+  #experiencia-mind .scene-points li { padding:5px 0; font-size:.8rem; line-height:1.38; border-bottom:1px solid rgba(34,51,59,.14); }
+  #experiencia-mind .visual-caption, html.mind-ready #experiencia-mind .visual-caption { display:grid; margin:0 7px; padding:5px 0 0; grid-template-columns:auto minmax(0,1fr); gap:6px; }
+  #experiencia-mind .beat-caption, html.mind-ready #experiencia-mind .beat-caption { display:block; font-size:.72rem; line-height:1.3; -webkit-line-clamp:unset; overflow:visible; }
+}
