@@ -442,3 +442,103 @@ html:not(.evos-ready) .scene-svg [data-in], html:not(.evos-ready) .scene-svg [da
   .track { transition: none; }
 }
 html[data-reduced-motion="true"] .track { transition: none; }
+/* EVOS v21 · Contrato de aprovechamiento del espacio.
+   Sólo el demostrador #experiencia-evos; no toca cabecera, artículos, navegación ni textos.
+   Cargar al FINAL de experience.css, después de todas las reglas existentes. */
+#experiencia-evos .exp-main { container-type:inline-size; container-name:evos-stage; }
+#experiencia-evos .scene {
+  grid-template-columns:minmax(220px, 27%) minmax(0,1fr);
+  min-height:0; align-items:start;
+}
+#experiencia-evos .scene-copy {
+  min-width:0; align-self:stretch; padding:clamp(14px,1.5vw,22px);
+  gap:8px;
+}
+#experiencia-evos .scene-lead { max-width:none; }
+#experiencia-evos .scene-points.scene-triad {
+  display:block; min-width:0; width:auto; margin-top:14px; padding:10px 0 0;
+  background:transparent; border:0; border-top:1px solid var(--linea-fuerte);
+}
+#experiencia-evos .scene-triad::before, #experiencia-evos .scene-triad li::before { content:none; display:none; }
+#experiencia-evos .scene-triad li {
+  display:block; min-width:0; width:100%; padding:7px 0; border-bottom:1px solid var(--linea);
+  white-space:normal; overflow-wrap:normal; word-break:normal;
+}
+#experiencia-evos .scene-triad li:last-child { border:0; }
+#experiencia-evos .scene-triad .triad-label {
+  display:block; margin:0 0 3px; color:var(--granate);
+  font:500 .64rem/1.25 var(--mono); text-transform:uppercase; letter-spacing:.065em;
+}
+#experiencia-evos .scene-triad .triad-text {
+  display:block; min-width:0; width:auto; color:var(--tinta);
+  font:600 .84rem/1.38 var(--texto); overflow-wrap:normal; word-break:normal;
+}
+#experiencia-evos .scene-visual {
+  min-width:0; min-height:0; padding:12px 13px 10px; margin:0;
+  border:0; background:var(--blanco);
+}
+#experiencia-evos .visual-frame {
+  display:block; flex:0 0 auto; min-width:0; min-height:0; height:auto;
+  padding:0; margin:0; border:0; background:transparent; overflow:visible;
+}
+#experiencia-evos .visual-frame > svg.scene-svg {
+  width:100%; height:auto; max-height:none; min-height:0; background:transparent!important;
+  margin:0; padding:0; overflow:visible;
+}
+#experiencia-evos .visual-frame > svg.scene-svg:not(.scene-svg--m) { display:block; }
+#experiencia-evos .visual-frame > svg.scene-svg--m { display:none; }
+#experiencia-evos .visual-caption { margin-top:3px; padding-top:7px; border-top:1px solid var(--linea); }
+#experiencia-evos .beat-caption { min-height:0; }
+
+/* En una columna cuando el escenario real —no la pantalla— es estrecho. */
+@container evos-stage (max-width: 800px) {
+  #experiencia-evos .scene { display:flex; flex-direction:column; align-items:stretch; }
+  #experiencia-evos .scene-copy { display:contents; }
+  #experiencia-evos .scene-eyebrow { order:1; margin:14px 16px 0; }
+  #experiencia-evos .scene-title { order:2; margin:5px 16px 0; }
+  #experiencia-evos .scene-visual { order:3; padding:9px 13px; margin:8px 0 0; }
+  #experiencia-evos .scene-lead { order:4; margin:8px 16px 0; }
+  #experiencia-evos .scene-points { order:5; margin:10px 16px 12px; }
+  #experiencia-evos .scene-points.scene-triad { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:10px 16px 12px; }
+  #experiencia-evos .scene-triad li { border:0; }
+}
+/* Tablet y escritorio estrecho: el SVG ocupa el ancho del lienzo sin límite por vh. */
+@media (min-width:641px) and (max-width:900px) {
+  #experiencia-evos .scene-visual { max-width:800px; width:100%; align-self:center; }
+}
+/* Teléfono: el diagrama manda. Altura intrínseca, no compresión por flex.
+   El carril y el dock permanecen en su sitio; si hace falta, se desplaza la escena.
+   No se oculta la tríada de valor ni se corta texto para simular una pantalla sin scroll. */
+@media (max-width:640px) {
+  #experiencia-evos .scene { display:flex; flex-direction:column; align-items:stretch; }
+  #experiencia-evos .scene-copy { display:contents; }
+  html.evos-ready #experiencia-evos .scene { overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; overscroll-behavior-y:auto; }
+  #experiencia-evos .scene-eyebrow { order:1; margin:10px 12px 0; flex:none; }
+  #experiencia-evos .scene-title { order:2; margin:4px 12px 0; font-size:clamp(1.13rem,5.2vw,1.4rem); flex:none; }
+  html.evos-ready #experiencia-evos .scene-visual,
+  #experiencia-evos .scene-visual {
+    order:3; display:block; flex:0 0 auto; width:auto; margin:6px 0 0; padding:4px 5px 5px;
+  }
+  html.evos-ready #experiencia-evos .visual-frame,
+  #experiencia-evos .visual-frame { display:block; flex:none; min-height:0; height:auto; overflow:visible; padding:0; }
+  #experiencia-evos .visual-frame > svg.scene-svg:not(.scene-svg--m) { display:none; }
+  html.evos-ready #experiencia-evos .visual-frame > svg.scene-svg--m,
+  #experiencia-evos .visual-frame > svg.scene-svg--m {
+    display:block; width:100%; height:auto; max-height:none; max-width:none; flex:none;
+  }
+  #experiencia-evos .scene-lead, html.evos-ready #experiencia-evos .scene-lead {
+    order:4; flex:none; margin:7px 12px 0; font-size:.83rem; line-height:1.4;
+  }
+  #experiencia-evos .scene-points.scene-triad, html.evos-ready #experiencia-evos .scene-points.scene-triad {
+    order:5; display:block; flex:none; margin:9px 12px 10px; padding:4px 0 0;
+  }
+  #experiencia-evos .scene-triad li { padding:5px 0; font-size:.8rem; line-height:1.38; border-bottom:1px solid var(--linea); }
+  #experiencia-evos .scene-triad .triad-label { display:inline; margin:0 5px 0 0; font-size:.61rem; }
+  #experiencia-evos .scene-triad .triad-text { display:inline; font-size:.82rem; }
+  #experiencia-evos .visual-caption, html.evos-ready #experiencia-evos .visual-caption {
+    display:grid; margin:0 7px; padding:5px 0 0; grid-template-columns:auto minmax(0,1fr); gap:6px;
+  }
+  #experiencia-evos .beat-caption, html.evos-ready #experiencia-evos .beat-caption {
+    display:block; font-size:.72rem; line-height:1.3; -webkit-line-clamp:unset; overflow:visible;
+  }
+}
