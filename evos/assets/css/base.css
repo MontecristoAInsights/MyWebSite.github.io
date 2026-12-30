@@ -49,6 +49,7 @@ ul, ol { padding: 0; list-style: none; }
   min-height: 58px; padding-block: 8px;
 }
 .brand { display: inline-flex; align-items: center; gap: 13px; text-decoration: none; min-width: 0; }
+.brand-home, .brand-item { display: inline-flex; align-items: center; text-decoration: none; }
 .brand-mc { display: block; height: 32px; width: auto; }
 .brand-sep { width: 1px; height: 26px; background: rgba(245, 240, 230, .26); flex: none; }
 .brand-evos { display: block; height: 26px; width: auto; opacity: .96; }
