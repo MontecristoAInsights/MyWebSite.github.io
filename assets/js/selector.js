@@ -12,15 +12,35 @@ function init() {
   const statusEl = root.querySelector('.rail-status');
   const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
   const narrowMQ = window.matchMedia('(max-width: 860px)');
-  // En móvil, al pulsar PLAY la vista se ajusta sola: del riel (carrusel) a la respuesta gráfica, en una sola pantalla.
+  // En móvil, al pulsar PLAY la vista se ajusta sola: encuadra desde el logotipo del producto hasta el
+  // final de la gráfica dinámica (v5). Si en una pantalla muy baja no cabe todo, prioriza la gráfica completa.
   function fitStage() {
     if (!narrowMQ.matches || reduceMQ.matches) return;
-    const sec = document.querySelector('.selector2');
-    if (!sec) return;
+    const slide = slideOf(sel);
     const head = document.querySelector('.site-header');
     const hh = head ? head.getBoundingClientRect().height : 0;
-    const y = sec.getBoundingClientRect().top + window.scrollY - hh;
-    try { window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); } catch { window.scrollTo(0, Math.max(0, y)); }
+    const mark = slide ? slide.querySelector('.hero-mark') : null;
+    const scene = slide ? slide.querySelector('.slide-scene') : null;
+    const vh = window.innerHeight;
+    const pad = 8;
+    let y = null;
+    if (mark) {
+      y = mark.getBoundingClientRect().top + window.scrollY - hh - 6;
+      if (scene) {
+        const sr = scene.getBoundingClientRect();
+        if (sr.height > 0) {
+          const bottomY = sr.bottom + window.scrollY - vh + pad;
+          if (y < bottomY) y = bottomY;
+        }
+      }
+    } else {
+      const sec = document.querySelector('.selector2');
+      if (!sec) return;
+      y = sec.getBoundingClientRect().top + window.scrollY - hh;
+    }
+    const maxY = Math.max(0, document.documentElement.scrollHeight - vh);
+    y = Math.max(0, Math.min(maxY, y));
+    try { window.scrollTo({ top: y, behavior: 'smooth' }); } catch { window.scrollTo(0, y); }
   }
 
   // un renderer por escena (escritorio y móvil comparten línea de tiempo; sólo uno está visible)
